@@ -1,0 +1,2564 @@
+[
+  {
+    "date_id": "01-01",
+    "verse_en": "For I know the plans I have for you, declares the Lord, plans for your welfare and not for harm, to give you a future with hope.",
+    "verse_ta": "உங்களுக்குப் பிற்காலமும் நம்பிக்கையும் உண்டாகும் படிக்கு நான் உங்களைப் பற்றி நினைத்திருக்கிற நினைவுகளை அறிவேன் என்று ஆண்டவர் சொல்லுகிறார்.",
+    "ref_en": "Jeremiah 29:11",
+    "ref_ta": "எரேமியா 29:11"
+  },
+  {
+    "date_id": "01-02",
+    "verse_en": "Hail, full of grace, the Lord is with you!",
+    "verse_ta": "அருள் மிகப்பெற்றவரே வாழ்க! ஆண்டவர் உம்மோடு இருக்கிறார்.",
+    "ref_en": "Luke 1:28",
+    "ref_ta": "லூக்கா 1:28"
+  },
+  {
+    "date_id": "01-03",
+    "verse_en": "I am the living bread that came down from heaven. Whoever eats of this bread will live forever.",
+    "verse_ta": "விண்ணகத்திலிருந்து இறங்கிவந்த வாழ்வு தரும் உணவு நானே. இந்த உணவை எவராவது உண்டால் அவர் என்றுமே வாழ்வார்.",
+    "ref_en": "John 6:51",
+    "ref_ta": "யோவான் 6:51"
+  },
+  {
+    "date_id": "01-04",
+    "verse_en": "The souls of the righteous are in the hand of God, and no torment will ever touch them.",
+    "verse_ta": "நேர்மையாளரின் ஆன்மாக்கள் கடவுளின் கையில் இருக்கின்றன. எந்த வேதனையும் அவர்களைத் தீண்டாது.",
+    "ref_en": "Wisdom 3:1",
+    "ref_ta": "ஞானாகமம் 3:1"
+  },
+  {
+    "date_id": "01-05",
+    "verse_en": "My child, when you come to serve the Lord, prepare yourself for testing.",
+    "verse_ta": "மகனே, ஆண்டவருக்குப் பணிபுரிய நீ வந்தால், சோதனையை எதிர்கொள்ளத் தயாராயிரு.",
+    "ref_en": "Sirach 2:1",
+    "ref_ta": "சீராக் 2:1"
+  },
+  {
+    "date_id": "01-06",
+    "verse_en": "And I tell you, you are Peter, and on this rock I will build my church.",
+    "verse_ta": "நீ பேதுரு; இந்தப் பாறையின்மேல் என் திருச்சபையைக் கட்டுவேன்.",
+    "ref_en": "Matthew 16:18",
+    "ref_ta": "மத்தேயு 16:18"
+  },
+  {
+    "date_id": "01-07",
+    "verse_en": "The Lord is my shepherd, I shall not want.",
+    "verse_ta": "ஆண்டவரே என் ஆயர்; எனக்கேதும் குறையில்லை.",
+    "ref_en": "Psalm 23:1",
+    "ref_ta": "திருப்பாடல்கள் 23:1"
+  },
+  {
+    "date_id": "01-08",
+    "verse_en": "Do this in memory of me.",
+    "verse_ta": "இதை என் நினைவாகச் செய்யுங்கள்.",
+    "ref_en": "Luke 22:19",
+    "ref_ta": "லூக்கா 22:19"
+  },
+  {
+    "date_id": "01-09",
+    "verse_en": "Love is patient; love is kind; love is not envious or boastful or arrogant.",
+    "verse_ta": "அன்பு பொறுமையுள்ளது; நன்மை செய்யும்; பொறாமைப்படாது; தற்புகழ்ச்சி கொள்ளாது; இறுமாப்பு அடையாது.",
+    "ref_en": "1 Corinthians 13:4",
+    "ref_ta": "1 கொரிந்தியர் 13:4"
+  },
+  {
+    "date_id": "01-10",
+    "verse_en": "I can do all things through him who strengthens me.",
+    "verse_ta": "எனக்கு வலுவூட்டுகிறவர் வழியாக எல்லாவற்றையும் செய்ய எனக்கு ஆற்றல் உண்டு.",
+    "ref_en": "Philippians 4:13",
+    "ref_ta": "பிலிப்பியர் 4:13"
+  },
+  {
+    "date_id": "01-11",
+    "verse_en": "Peace I leave with you; my peace I give to you.",
+    "verse_ta": "அமைதியை உங்களுக்கு விட்டுச் செல்கிறேன்; என் அமைதியையே உங்களுக்கு அளிக்கிறேன்.",
+    "ref_en": "John 14:27",
+    "ref_ta": "யோவான் 14:27"
+  },
+  {
+    "date_id": "01-12",
+    "verse_en": "Trust in the Lord with all your heart, and do not rely on your own insight.",
+    "verse_ta": "உன் முழு இதயத்தோடு ஆண்டவரை நம்பு; உன் சொந்த அறிவாற்றலைச் சாராதே.",
+    "ref_en": "Proverbs 3:5",
+    "ref_ta": "நீதிமொழிகள் 3:5"
+  },
+  {
+    "date_id": "01-13",
+    "verse_en": "Be strong and courageous; do not be frightened or dismayed, for the Lord your God is with you wherever you go.",
+    "verse_ta": "உனக்குக் கட்டளையிட்டது நான் அல்லவா? வீறு கொள், ௧லங்காதே, திகைக்காதே; நீ செல்லும் இடமெல்லாம் உன் கடவுளாகிய ஆண்டவர் உன்னோடு இருக்கிறார்.",
+    "ref_en": "Joshua 1:9",
+    "ref_ta": "யோசுவா 1:9"
+  },
+  {
+    "date_id": "01-14",
+    "verse_en": "Come to me, all you that are weary and are carrying heavy burdens, and I will give you rest.",
+    "verse_ta": "பெருஞ்சுமை சுமந்து சோர்ந்திருப்பவர்களே, எல்லாரும் என்னிடம் வாருங்கள், நான் உங்களுக்கு இளைப்பாறுதல் தருவேன்.",
+    "ref_en": "Matthew 11:28",
+    "ref_ta": "மத்தேயு 11:28"
+  },
+  {
+    "date_id": "01-15",
+    "verse_en": "My soul magnifies the Lord, and my spirit rejoices in God my Savior.",
+    "verse_ta": "ஆண்டவரை எனது உள்ளம் போற்றிப் பெருமைப்படுத்துகின்றது. என் மீட்பராம் கடவுளை நினைத்து எனது மனம் பேருவகை கொள்கின்றது.",
+    "ref_en": "Luke 1:46-47",
+    "ref_ta": "லூக்கா 1:46-47"
+  },
+  {
+    "date_id": "01-16",
+    "verse_en": "For I know the plans I have for you, declares the Lord, plans for your welfare and not for harm, to give you a future with hope.",
+    "verse_ta": "உங்களுக்குப் பிற்காலமும் நம்பிக்கையும் உண்டாகும் படிக்கு நான் உங்களைப் பற்றி நினைத்திருக்கிற நினைவுகளை அறிவேன் என்று ஆண்டவர் சொல்லுகிறார்.",
+    "ref_en": "Jeremiah 29:11",
+    "ref_ta": "எரேமியா 29:11"
+  },
+  {
+    "date_id": "01-17",
+    "verse_en": "Hail, full of grace, the Lord is with you!",
+    "verse_ta": "அருள் மிகப்பெற்றவரே வாழ்க! ஆண்டவர் உம்மோடு இருக்கிறார்.",
+    "ref_en": "Luke 1:28",
+    "ref_ta": "லூக்கா 1:28"
+  },
+  {
+    "date_id": "01-18",
+    "verse_en": "I am the living bread that came down from heaven. Whoever eats of this bread will live forever.",
+    "verse_ta": "விண்ணகத்திலிருந்து இறங்கிவந்த வாழ்வு தரும் உணவு நானே. இந்த உணவை எவராவது உண்டால் அவர் என்றுமே வாழ்வார்.",
+    "ref_en": "John 6:51",
+    "ref_ta": "யோவான் 6:51"
+  },
+  {
+    "date_id": "01-19",
+    "verse_en": "The souls of the righteous are in the hand of God, and no torment will ever touch them.",
+    "verse_ta": "நேர்மையாளரின் ஆன்மாக்கள் கடவுளின் கையில் இருக்கின்றன. எந்த வேதனையும் அவர்களைத் தீண்டாது.",
+    "ref_en": "Wisdom 3:1",
+    "ref_ta": "ஞானாகமம் 3:1"
+  },
+  {
+    "date_id": "01-20",
+    "verse_en": "My child, when you come to serve the Lord, prepare yourself for testing.",
+    "verse_ta": "மகனே, ஆண்டவருக்குப் பணிபுரிய நீ வந்தால், சோதனையை எதிர்கொள்ளத் தயாராயிரு.",
+    "ref_en": "Sirach 2:1",
+    "ref_ta": "சீராக் 2:1"
+  },
+  {
+    "date_id": "01-21",
+    "verse_en": "And I tell you, you are Peter, and on this rock I will build my church.",
+    "verse_ta": "நீ பேதுரு; இந்தப் பாறையின்மேல் என் திருச்சபையைக் கட்டுவேன்.",
+    "ref_en": "Matthew 16:18",
+    "ref_ta": "மத்தேயு 16:18"
+  },
+  {
+    "date_id": "01-22",
+    "verse_en": "The Lord is my shepherd, I shall not want.",
+    "verse_ta": "ஆண்டவரே என் ஆயர்; எனக்கேதும் குறையில்லை.",
+    "ref_en": "Psalm 23:1",
+    "ref_ta": "திருப்பாடல்கள் 23:1"
+  },
+  {
+    "date_id": "01-23",
+    "verse_en": "Do this in memory of me.",
+    "verse_ta": "இதை என் நினைவாகச் செய்யுங்கள்.",
+    "ref_en": "Luke 22:19",
+    "ref_ta": "லூக்கா 22:19"
+  },
+  {
+    "date_id": "01-24",
+    "verse_en": "Love is patient; love is kind; love is not envious or boastful or arrogant.",
+    "verse_ta": "அன்பு பொறுமையுள்ளது; நன்மை செய்யும்; பொறாமைப்படாது; தற்புகழ்ச்சி கொள்ளாது; இறுமாப்பு அடையாது.",
+    "ref_en": "1 Corinthians 13:4",
+    "ref_ta": "1 கொரிந்தியர் 13:4"
+  },
+  {
+    "date_id": "01-25",
+    "verse_en": "I can do all things through him who strengthens me.",
+    "verse_ta": "எனக்கு வலுவூட்டுகிறவர் வழியாக எல்லாவற்றையும் செய்ய எனக்கு ஆற்றல் உண்டு.",
+    "ref_en": "Philippians 4:13",
+    "ref_ta": "பிலிப்பியர் 4:13"
+  },
+  {
+    "date_id": "01-26",
+    "verse_en": "Peace I leave with you; my peace I give to you.",
+    "verse_ta": "அமைதியை உங்களுக்கு விட்டுச் செல்கிறேன்; என் அமைதியையே உங்களுக்கு அளிக்கிறேன்.",
+    "ref_en": "John 14:27",
+    "ref_ta": "யோவான் 14:27"
+  },
+  {
+    "date_id": "01-27",
+    "verse_en": "Trust in the Lord with all your heart, and do not rely on your own insight.",
+    "verse_ta": "உன் முழு இதயத்தோடு ஆண்டவரை நம்பு; உன் சொந்த அறிவாற்றலைச் சாராதே.",
+    "ref_en": "Proverbs 3:5",
+    "ref_ta": "நீதிமொழிகள் 3:5"
+  },
+  {
+    "date_id": "01-28",
+    "verse_en": "Be strong and courageous; do not be frightened or dismayed, for the Lord your God is with you wherever you go.",
+    "verse_ta": "உனக்குக் கட்டளையிட்டது நான் அல்லவா? வீறு கொள், ௧லங்காதே, திகைக்காதே; நீ செல்லும் இடமெல்லாம் உன் கடவுளாகிய ஆண்டவர் உன்னோடு இருக்கிறார்.",
+    "ref_en": "Joshua 1:9",
+    "ref_ta": "யோசுவா 1:9"
+  },
+  {
+    "date_id": "01-29",
+    "verse_en": "Come to me, all you that are weary and are carrying heavy burdens, and I will give you rest.",
+    "verse_ta": "பெருஞ்சுமை சுமந்து சோர்ந்திருப்பவர்களே, எல்லாரும் என்னிடம் வாருங்கள், நான் உங்களுக்கு இளைப்பாறுதல் தருவேன்.",
+    "ref_en": "Matthew 11:28",
+    "ref_ta": "மத்தேயு 11:28"
+  },
+  {
+    "date_id": "01-30",
+    "verse_en": "My soul magnifies the Lord, and my spirit rejoices in God my Savior.",
+    "verse_ta": "ஆண்டவரை எனது உள்ளம் போற்றிப் பெருமைப்படுத்துகின்றது. என் மீட்பராம் கடவுளை நினைத்து எனது மனம் பேருவகை கொள்கின்றது.",
+    "ref_en": "Luke 1:46-47",
+    "ref_ta": "லூக்கா 1:46-47"
+  },
+  {
+    "date_id": "01-31",
+    "verse_en": "For I know the plans I have for you, declares the Lord, plans for your welfare and not for harm, to give you a future with hope.",
+    "verse_ta": "உங்களுக்குப் பிற்காலமும் நம்பிக்கையும் உண்டாகும் படிக்கு நான் உங்களைப் பற்றி நினைத்திருக்கிற நினைவுகளை அறிவேன் என்று ஆண்டவர் சொல்லுகிறார்.",
+    "ref_en": "Jeremiah 29:11",
+    "ref_ta": "எரேமியா 29:11"
+  },
+  {
+    "date_id": "02-01",
+    "verse_en": "Hail, full of grace, the Lord is with you!",
+    "verse_ta": "அருள் மிகப்பெற்றவரே வாழ்க! ஆண்டவர் உம்மோடு இருக்கிறார்.",
+    "ref_en": "Luke 1:28",
+    "ref_ta": "லூக்கா 1:28"
+  },
+  {
+    "date_id": "02-02",
+    "verse_en": "I am the living bread that came down from heaven. Whoever eats of this bread will live forever.",
+    "verse_ta": "விண்ணகத்திலிருந்து இறங்கிவந்த வாழ்வு தரும் உணவு நானே. இந்த உணவை எவராவது உண்டால் அவர் என்றுமே வாழ்வார்.",
+    "ref_en": "John 6:51",
+    "ref_ta": "யோவான் 6:51"
+  },
+  {
+    "date_id": "02-03",
+    "verse_en": "The souls of the righteous are in the hand of God, and no torment will ever touch them.",
+    "verse_ta": "நேர்மையாளரின் ஆன்மாக்கள் கடவுளின் கையில் இருக்கின்றன. எந்த வேதனையும் அவர்களைத் தீண்டாது.",
+    "ref_en": "Wisdom 3:1",
+    "ref_ta": "ஞானாகமம் 3:1"
+  },
+  {
+    "date_id": "02-04",
+    "verse_en": "My child, when you come to serve the Lord, prepare yourself for testing.",
+    "verse_ta": "மகனே, ஆண்டவருக்குப் பணிபுரிய நீ வந்தால், சோதனையை எதிர்கொள்ளத் தயாராயிரு.",
+    "ref_en": "Sirach 2:1",
+    "ref_ta": "சீராக் 2:1"
+  },
+  {
+    "date_id": "02-05",
+    "verse_en": "And I tell you, you are Peter, and on this rock I will build my church.",
+    "verse_ta": "நீ பேதுரு; இந்தப் பாறையின்மேல் என் திருச்சபையைக் கட்டுவேன்.",
+    "ref_en": "Matthew 16:18",
+    "ref_ta": "மத்தேயு 16:18"
+  },
+  {
+    "date_id": "02-06",
+    "verse_en": "The Lord is my shepherd, I shall not want.",
+    "verse_ta": "ஆண்டவரே என் ஆயர்; எனக்கேதும் குறையில்லை.",
+    "ref_en": "Psalm 23:1",
+    "ref_ta": "திருப்பாடல்கள் 23:1"
+  },
+  {
+    "date_id": "02-07",
+    "verse_en": "Do this in memory of me.",
+    "verse_ta": "இதை என் நினைவாகச் செய்யுங்கள்.",
+    "ref_en": "Luke 22:19",
+    "ref_ta": "லூக்கா 22:19"
+  },
+  {
+    "date_id": "02-08",
+    "verse_en": "Love is patient; love is kind; love is not envious or boastful or arrogant.",
+    "verse_ta": "அன்பு பொறுமையுள்ளது; நன்மை செய்யும்; பொறாமைப்படாது; தற்புகழ்ச்சி கொள்ளாது; இறுமாப்பு அடையாது.",
+    "ref_en": "1 Corinthians 13:4",
+    "ref_ta": "1 கொரிந்தியர் 13:4"
+  },
+  {
+    "date_id": "02-09",
+    "verse_en": "I can do all things through him who strengthens me.",
+    "verse_ta": "எனக்கு வலுவூட்டுகிறவர் வழியாக எல்லாவற்றையும் செய்ய எனக்கு ஆற்றல் உண்டு.",
+    "ref_en": "Philippians 4:13",
+    "ref_ta": "பிலிப்பியர் 4:13"
+  },
+  {
+    "date_id": "02-10",
+    "verse_en": "Peace I leave with you; my peace I give to you.",
+    "verse_ta": "அமைதியை உங்களுக்கு விட்டுச் செல்கிறேன்; என் அமைதியையே உங்களுக்கு அளிக்கிறேன்.",
+    "ref_en": "John 14:27",
+    "ref_ta": "யோவான் 14:27"
+  },
+  {
+    "date_id": "02-11",
+    "verse_en": "Trust in the Lord with all your heart, and do not rely on your own insight.",
+    "verse_ta": "உன் முழு இதயத்தோடு ஆண்டவரை நம்பு; உன் சொந்த அறிவாற்றலைச் சாராதே.",
+    "ref_en": "Proverbs 3:5",
+    "ref_ta": "நீதிமொழிகள் 3:5"
+  },
+  {
+    "date_id": "02-12",
+    "verse_en": "Be strong and courageous; do not be frightened or dismayed, for the Lord your God is with you wherever you go.",
+    "verse_ta": "உனக்குக் கட்டளையிட்டது நான் அல்லவா? வீறு கொள், ௧லங்காதே, திகைக்காதே; நீ செல்லும் இடமெல்லாம் உன் கடவுளாகிய ஆண்டவர் உன்னோடு இருக்கிறார்.",
+    "ref_en": "Joshua 1:9",
+    "ref_ta": "யோசுவா 1:9"
+  },
+  {
+    "date_id": "02-13",
+    "verse_en": "Come to me, all you that are weary and are carrying heavy burdens, and I will give you rest.",
+    "verse_ta": "பெருஞ்சுமை சுமந்து சோர்ந்திருப்பவர்களே, எல்லாரும் என்னிடம் வாருங்கள், நான் உங்களுக்கு இளைப்பாறுதல் தருவேன்.",
+    "ref_en": "Matthew 11:28",
+    "ref_ta": "மத்தேயு 11:28"
+  },
+  {
+    "date_id": "02-14",
+    "verse_en": "My soul magnifies the Lord, and my spirit rejoices in God my Savior.",
+    "verse_ta": "ஆண்டவரை எனது உள்ளம் போற்றிப் பெருமைப்படுத்துகின்றது. என் மீட்பராம் கடவுளை நினைத்து எனது மனம் பேருவகை கொள்கின்றது.",
+    "ref_en": "Luke 1:46-47",
+    "ref_ta": "லூக்கா 1:46-47"
+  },
+  {
+    "date_id": "02-15",
+    "verse_en": "For I know the plans I have for you, declares the Lord, plans for your welfare and not for harm, to give you a future with hope.",
+    "verse_ta": "உங்களுக்குப் பிற்காலமும் நம்பிக்கையும் உண்டாகும் படிக்கு நான் உங்களைப் பற்றி நினைத்திருக்கிற நினைவுகளை அறிவேன் என்று ஆண்டவர் சொல்லுகிறார்.",
+    "ref_en": "Jeremiah 29:11",
+    "ref_ta": "எரேமியா 29:11"
+  },
+  {
+    "date_id": "02-16",
+    "verse_en": "Hail, full of grace, the Lord is with you!",
+    "verse_ta": "அருள் மிகப்பெற்றவரே வாழ்க! ஆண்டவர் உம்மோடு இருக்கிறார்.",
+    "ref_en": "Luke 1:28",
+    "ref_ta": "லூக்கா 1:28"
+  },
+  {
+    "date_id": "02-17",
+    "verse_en": "I am the living bread that came down from heaven. Whoever eats of this bread will live forever.",
+    "verse_ta": "விண்ணகத்திலிருந்து இறங்கிவந்த வாழ்வு தரும் உணவு நானே. இந்த உணவை எவராவது உண்டால் அவர் என்றுமே வாழ்வார்.",
+    "ref_en": "John 6:51",
+    "ref_ta": "யோவான் 6:51"
+  },
+  {
+    "date_id": "02-18",
+    "verse_en": "The souls of the righteous are in the hand of God, and no torment will ever touch them.",
+    "verse_ta": "நேர்மையாளரின் ஆன்மாக்கள் கடவுளின் கையில் இருக்கின்றன. எந்த வேதனையும் அவர்களைத் தீண்டாது.",
+    "ref_en": "Wisdom 3:1",
+    "ref_ta": "ஞானாகமம் 3:1"
+  },
+  {
+    "date_id": "02-19",
+    "verse_en": "My child, when you come to serve the Lord, prepare yourself for testing.",
+    "verse_ta": "மகனே, ஆண்டவருக்குப் பணிபுரிய நீ வந்தால், சோதனையை எதிர்கொள்ளத் தயாராயிரு.",
+    "ref_en": "Sirach 2:1",
+    "ref_ta": "சீராக் 2:1"
+  },
+  {
+    "date_id": "02-20",
+    "verse_en": "And I tell you, you are Peter, and on this rock I will build my church.",
+    "verse_ta": "நீ பேதுரு; இந்தப் பாறையின்மேல் என் திருச்சபையைக் கட்டுவேன்.",
+    "ref_en": "Matthew 16:18",
+    "ref_ta": "மத்தேயு 16:18"
+  },
+  {
+    "date_id": "02-21",
+    "verse_en": "The Lord is my shepherd, I shall not want.",
+    "verse_ta": "ஆண்டவரே என் ஆயர்; எனக்கேதும் குறையில்லை.",
+    "ref_en": "Psalm 23:1",
+    "ref_ta": "திருப்பாடல்கள் 23:1"
+  },
+  {
+    "date_id": "02-22",
+    "verse_en": "Do this in memory of me.",
+    "verse_ta": "இதை என் நினைவாகச் செய்யுங்கள்.",
+    "ref_en": "Luke 22:19",
+    "ref_ta": "லூக்கா 22:19"
+  },
+  {
+    "date_id": "02-23",
+    "verse_en": "Love is patient; love is kind; love is not envious or boastful or arrogant.",
+    "verse_ta": "அன்பு பொறுமையுள்ளது; நன்மை செய்யும்; பொறாமைப்படாது; தற்புகழ்ச்சி கொள்ளாது; இறுமாப்பு அடையாது.",
+    "ref_en": "1 Corinthians 13:4",
+    "ref_ta": "1 கொரிந்தியர் 13:4"
+  },
+  {
+    "date_id": "02-24",
+    "verse_en": "I can do all things through him who strengthens me.",
+    "verse_ta": "எனக்கு வலுவூட்டுகிறவர் வழியாக எல்லாவற்றையும் செய்ய எனக்கு ஆற்றல் உண்டு.",
+    "ref_en": "Philippians 4:13",
+    "ref_ta": "பிலிப்பியர் 4:13"
+  },
+  {
+    "date_id": "02-25",
+    "verse_en": "Peace I leave with you; my peace I give to you.",
+    "verse_ta": "அமைதியை உங்களுக்கு விட்டுச் செல்கிறேன்; என் அமைதியையே உங்களுக்கு அளிக்கிறேன்.",
+    "ref_en": "John 14:27",
+    "ref_ta": "யோவான் 14:27"
+  },
+  {
+    "date_id": "02-26",
+    "verse_en": "Trust in the Lord with all your heart, and do not rely on your own insight.",
+    "verse_ta": "உன் முழு இதயத்தோடு ஆண்டவரை நம்பு; உன் சொந்த அறிவாற்றலைச் சாராதே.",
+    "ref_en": "Proverbs 3:5",
+    "ref_ta": "நீதிமொழிகள் 3:5"
+  },
+  {
+    "date_id": "02-27",
+    "verse_en": "Be strong and courageous; do not be frightened or dismayed, for the Lord your God is with you wherever you go.",
+    "verse_ta": "உனக்குக் கட்டளையிட்டது நான் அல்லவா? வீறு கொள், ௧லங்காதே, திகைக்காதே; நீ செல்லும் இடமெல்லாம் உன் கடவுளாகிய ஆண்டவர் உன்னோடு இருக்கிறார்.",
+    "ref_en": "Joshua 1:9",
+    "ref_ta": "யோசுவா 1:9"
+  },
+  {
+    "date_id": "02-28",
+    "verse_en": "Come to me, all you that are weary and are carrying heavy burdens, and I will give you rest.",
+    "verse_ta": "பெருஞ்சுமை சுமந்து சோர்ந்திருப்பவர்களே, எல்லாரும் என்னிடம் வாருங்கள், நான் உங்களுக்கு இளைப்பாறுதல் தருவேன்.",
+    "ref_en": "Matthew 11:28",
+    "ref_ta": "மத்தேயு 11:28"
+  },
+  {
+    "date_id": "02-29",
+    "verse_en": "My soul magnifies the Lord, and my spirit rejoices in God my Savior.",
+    "verse_ta": "ஆண்டவரை எனது உள்ளம் போற்றிப் பெருமைப்படுத்துகின்றது. என் மீட்பராம் கடவுளை நினைத்து எனது மனம் பேருவகை கொள்கின்றது.",
+    "ref_en": "Luke 1:46-47",
+    "ref_ta": "லூக்கா 1:46-47"
+  },
+  {
+    "date_id": "03-01",
+    "verse_en": "For I know the plans I have for you, declares the Lord, plans for your welfare and not for harm, to give you a future with hope.",
+    "verse_ta": "உங்களுக்குப் பிற்காலமும் நம்பிக்கையும் உண்டாகும் படிக்கு நான் உங்களைப் பற்றி நினைத்திருக்கிற நினைவுகளை அறிவேன் என்று ஆண்டவர் சொல்லுகிறார்.",
+    "ref_en": "Jeremiah 29:11",
+    "ref_ta": "எரேமியா 29:11"
+  },
+  {
+    "date_id": "03-02",
+    "verse_en": "Hail, full of grace, the Lord is with you!",
+    "verse_ta": "அருள் மிகப்பெற்றவரே வாழ்க! ஆண்டவர் உம்மோடு இருக்கிறார்.",
+    "ref_en": "Luke 1:28",
+    "ref_ta": "லூக்கா 1:28"
+  },
+  {
+    "date_id": "03-03",
+    "verse_en": "I am the living bread that came down from heaven. Whoever eats of this bread will live forever.",
+    "verse_ta": "விண்ணகத்திலிருந்து இறங்கிவந்த வாழ்வு தரும் உணவு நானே. இந்த உணவை எவராவது உண்டால் அவர் என்றுமே வாழ்வார்.",
+    "ref_en": "John 6:51",
+    "ref_ta": "யோவான் 6:51"
+  },
+  {
+    "date_id": "03-04",
+    "verse_en": "The souls of the righteous are in the hand of God, and no torment will ever touch them.",
+    "verse_ta": "நேர்மையாளரின் ஆன்மாக்கள் கடவுளின் கையில் இருக்கின்றன. எந்த வேதனையும் அவர்களைத் தீண்டாது.",
+    "ref_en": "Wisdom 3:1",
+    "ref_ta": "ஞானாகமம் 3:1"
+  },
+  {
+    "date_id": "03-05",
+    "verse_en": "My child, when you come to serve the Lord, prepare yourself for testing.",
+    "verse_ta": "மகனே, ஆண்டவருக்குப் பணிபுரிய நீ வந்தால், சோதனையை எதிர்கொள்ளத் தயாராயிரு.",
+    "ref_en": "Sirach 2:1",
+    "ref_ta": "சீராக் 2:1"
+  },
+  {
+    "date_id": "03-06",
+    "verse_en": "And I tell you, you are Peter, and on this rock I will build my church.",
+    "verse_ta": "நீ பேதுரு; இந்தப் பாறையின்மேல் என் திருச்சபையைக் கட்டுவேன்.",
+    "ref_en": "Matthew 16:18",
+    "ref_ta": "மத்தேயு 16:18"
+  },
+  {
+    "date_id": "03-07",
+    "verse_en": "The Lord is my shepherd, I shall not want.",
+    "verse_ta": "ஆண்டவரே என் ஆயர்; எனக்கேதும் குறையில்லை.",
+    "ref_en": "Psalm 23:1",
+    "ref_ta": "திருப்பாடல்கள் 23:1"
+  },
+  {
+    "date_id": "03-08",
+    "verse_en": "Do this in memory of me.",
+    "verse_ta": "இதை என் நினைவாகச் செய்யுங்கள்.",
+    "ref_en": "Luke 22:19",
+    "ref_ta": "லூக்கா 22:19"
+  },
+  {
+    "date_id": "03-09",
+    "verse_en": "Love is patient; love is kind; love is not envious or boastful or arrogant.",
+    "verse_ta": "அன்பு பொறுமையுள்ளது; நன்மை செய்யும்; பொறாமைப்படாது; தற்புகழ்ச்சி கொள்ளாது; இறுமாப்பு அடையாது.",
+    "ref_en": "1 Corinthians 13:4",
+    "ref_ta": "1 கொரிந்தியர் 13:4"
+  },
+  {
+    "date_id": "03-10",
+    "verse_en": "I can do all things through him who strengthens me.",
+    "verse_ta": "எனக்கு வலுவூட்டுகிறவர் வழியாக எல்லாவற்றையும் செய்ய எனக்கு ஆற்றல் உண்டு.",
+    "ref_en": "Philippians 4:13",
+    "ref_ta": "பிலிப்பியர் 4:13"
+  },
+  {
+    "date_id": "03-11",
+    "verse_en": "Peace I leave with you; my peace I give to you.",
+    "verse_ta": "அமைதியை உங்களுக்கு விட்டுச் செல்கிறேன்; என் அமைதியையே உங்களுக்கு அளிக்கிறேன்.",
+    "ref_en": "John 14:27",
+    "ref_ta": "யோவான் 14:27"
+  },
+  {
+    "date_id": "03-12",
+    "verse_en": "Trust in the Lord with all your heart, and do not rely on your own insight.",
+    "verse_ta": "உன் முழு இதயத்தோடு ஆண்டவரை நம்பு; உன் சொந்த அறிவாற்றலைச் சாராதே.",
+    "ref_en": "Proverbs 3:5",
+    "ref_ta": "நீதிமொழிகள் 3:5"
+  },
+  {
+    "date_id": "03-13",
+    "verse_en": "Be strong and courageous; do not be frightened or dismayed, for the Lord your God is with you wherever you go.",
+    "verse_ta": "உனக்குக் கட்டளையிட்டது நான் அல்லவா? வீறு கொள், ௧லங்காதே, திகைக்காதே; நீ செல்லும் இடமெல்லாம் உன் கடவுளாகிய ஆண்டவர் உன்னோடு இருக்கிறார்.",
+    "ref_en": "Joshua 1:9",
+    "ref_ta": "யோசுவா 1:9"
+  },
+  {
+    "date_id": "03-14",
+    "verse_en": "Come to me, all you that are weary and are carrying heavy burdens, and I will give you rest.",
+    "verse_ta": "பெருஞ்சுமை சுமந்து சோர்ந்திருப்பவர்களே, எல்லாரும் என்னிடம் வாருங்கள், நான் உங்களுக்கு இளைப்பாறுதல் தருவேன்.",
+    "ref_en": "Matthew 11:28",
+    "ref_ta": "மத்தேயு 11:28"
+  },
+  {
+    "date_id": "03-15",
+    "verse_en": "My soul magnifies the Lord, and my spirit rejoices in God my Savior.",
+    "verse_ta": "ஆண்டவரை எனது உள்ளம் போற்றிப் பெருமைப்படுத்துகின்றது. என் மீட்பராம் கடவுளை நினைத்து எனது மனம் பேருவகை கொள்கின்றது.",
+    "ref_en": "Luke 1:46-47",
+    "ref_ta": "லூக்கா 1:46-47"
+  },
+  {
+    "date_id": "03-16",
+    "verse_en": "For I know the plans I have for you, declares the Lord, plans for your welfare and not for harm, to give you a future with hope.",
+    "verse_ta": "உங்களுக்குப் பிற்காலமும் நம்பிக்கையும் உண்டாகும் படிக்கு நான் உங்களைப் பற்றி நினைத்திருக்கிற நினைவுகளை அறிவேன் என்று ஆண்டவர் சொல்லுகிறார்.",
+    "ref_en": "Jeremiah 29:11",
+    "ref_ta": "எரேமியா 29:11"
+  },
+  {
+    "date_id": "03-17",
+    "verse_en": "Hail, full of grace, the Lord is with you!",
+    "verse_ta": "அருள் மிகப்பெற்றவரே வாழ்க! ஆண்டவர் உம்மோடு இருக்கிறார்.",
+    "ref_en": "Luke 1:28",
+    "ref_ta": "லூக்கா 1:28"
+  },
+  {
+    "date_id": "03-18",
+    "verse_en": "I am the living bread that came down from heaven. Whoever eats of this bread will live forever.",
+    "verse_ta": "விண்ணகத்திலிருந்து இறங்கிவந்த வாழ்வு தரும் உணவு நானே. இந்த உணவை எவராவது உண்டால் அவர் என்றுமே வாழ்வார்.",
+    "ref_en": "John 6:51",
+    "ref_ta": "யோவான் 6:51"
+  },
+  {
+    "date_id": "03-19",
+    "verse_en": "The souls of the righteous are in the hand of God, and no torment will ever touch them.",
+    "verse_ta": "நேர்மையாளரின் ஆன்மாக்கள் கடவுளின் கையில் இருக்கின்றன. எந்த வேதனையும் அவர்களைத் தீண்டாது.",
+    "ref_en": "Wisdom 3:1",
+    "ref_ta": "ஞானாகமம் 3:1"
+  },
+  {
+    "date_id": "03-20",
+    "verse_en": "My child, when you come to serve the Lord, prepare yourself for testing.",
+    "verse_ta": "மகனே, ஆண்டவருக்குப் பணிபுரிய நீ வந்தால், சோதனையை எதிர்கொள்ளத் தயாராயிரு.",
+    "ref_en": "Sirach 2:1",
+    "ref_ta": "சீராக் 2:1"
+  },
+  {
+    "date_id": "03-21",
+    "verse_en": "And I tell you, you are Peter, and on this rock I will build my church.",
+    "verse_ta": "நீ பேதுரு; இந்தப் பாறையின்மேல் என் திருச்சபையைக் கட்டுவேன்.",
+    "ref_en": "Matthew 16:18",
+    "ref_ta": "மத்தேயு 16:18"
+  },
+  {
+    "date_id": "03-22",
+    "verse_en": "The Lord is my shepherd, I shall not want.",
+    "verse_ta": "ஆண்டவரே என் ஆயர்; எனக்கேதும் குறையில்லை.",
+    "ref_en": "Psalm 23:1",
+    "ref_ta": "திருப்பாடல்கள் 23:1"
+  },
+  {
+    "date_id": "03-23",
+    "verse_en": "Do this in memory of me.",
+    "verse_ta": "இதை என் நினைவாகச் செய்யுங்கள்.",
+    "ref_en": "Luke 22:19",
+    "ref_ta": "லூக்கா 22:19"
+  },
+  {
+    "date_id": "03-24",
+    "verse_en": "Love is patient; love is kind; love is not envious or boastful or arrogant.",
+    "verse_ta": "அன்பு பொறுமையுள்ளது; நன்மை செய்யும்; பொறாமைப்படாது; தற்புகழ்ச்சி கொள்ளாது; இறுமாப்பு அடையாது.",
+    "ref_en": "1 Corinthians 13:4",
+    "ref_ta": "1 கொரிந்தியர் 13:4"
+  },
+  {
+    "date_id": "03-25",
+    "verse_en": "I can do all things through him who strengthens me.",
+    "verse_ta": "எனக்கு வலுவூட்டுகிறவர் வழியாக எல்லாவற்றையும் செய்ய எனக்கு ஆற்றல் உண்டு.",
+    "ref_en": "Philippians 4:13",
+    "ref_ta": "பிலிப்பியர் 4:13"
+  },
+  {
+    "date_id": "03-26",
+    "verse_en": "Peace I leave with you; my peace I give to you.",
+    "verse_ta": "அமைதியை உங்களுக்கு விட்டுச் செல்கிறேன்; என் அமைதியையே உங்களுக்கு அளிக்கிறேன்.",
+    "ref_en": "John 14:27",
+    "ref_ta": "யோவான் 14:27"
+  },
+  {
+    "date_id": "03-27",
+    "verse_en": "Trust in the Lord with all your heart, and do not rely on your own insight.",
+    "verse_ta": "உன் முழு இதயத்தோடு ஆண்டவரை நம்பு; உன் சொந்த அறிவாற்றலைச் சாராதே.",
+    "ref_en": "Proverbs 3:5",
+    "ref_ta": "நீதிமொழிகள் 3:5"
+  },
+  {
+    "date_id": "03-28",
+    "verse_en": "Be strong and courageous; do not be frightened or dismayed, for the Lord your God is with you wherever you go.",
+    "verse_ta": "உனக்குக் கட்டளையிட்டது நான் அல்லவா? வீறு கொள், ௧லங்காதே, திகைக்காதே; நீ செல்லும் இடமெல்லாம் உன் கடவுளாகிய ஆண்டவர் உன்னோடு இருக்கிறார்.",
+    "ref_en": "Joshua 1:9",
+    "ref_ta": "யோசுவா 1:9"
+  },
+  {
+    "date_id": "03-29",
+    "verse_en": "Come to me, all you that are weary and are carrying heavy burdens, and I will give you rest.",
+    "verse_ta": "பெருஞ்சுமை சுமந்து சோர்ந்திருப்பவர்களே, எல்லாரும் என்னிடம் வாருங்கள், நான் உங்களுக்கு இளைப்பாறுதல் தருவேன்.",
+    "ref_en": "Matthew 11:28",
+    "ref_ta": "மத்தேயு 11:28"
+  },
+  {
+    "date_id": "03-30",
+    "verse_en": "My soul magnifies the Lord, and my spirit rejoices in God my Savior.",
+    "verse_ta": "ஆண்டவரை எனது உள்ளம் போற்றிப் பெருமைப்படுத்துகின்றது. என் மீட்பராம் கடவுளை நினைத்து எனது மனம் பேருவகை கொள்கின்றது.",
+    "ref_en": "Luke 1:46-47",
+    "ref_ta": "லூக்கா 1:46-47"
+  },
+  {
+    "date_id": "03-31",
+    "verse_en": "For I know the plans I have for you, declares the Lord, plans for your welfare and not for harm, to give you a future with hope.",
+    "verse_ta": "உங்களுக்குப் பிற்காலமும் நம்பிக்கையும் உண்டாகும் படிக்கு நான் உங்களைப் பற்றி நினைத்திருக்கிற நினைவுகளை அறிவேன் என்று ஆண்டவர் சொல்லுகிறார்.",
+    "ref_en": "Jeremiah 29:11",
+    "ref_ta": "எரேமியா 29:11"
+  },
+  {
+    "date_id": "04-01",
+    "verse_en": "Hail, full of grace, the Lord is with you!",
+    "verse_ta": "அருள் மிகப்பெற்றவரே வாழ்க! ஆண்டவர் உம்மோடு இருக்கிறார்.",
+    "ref_en": "Luke 1:28",
+    "ref_ta": "லூக்கா 1:28"
+  },
+  {
+    "date_id": "04-02",
+    "verse_en": "I am the living bread that came down from heaven. Whoever eats of this bread will live forever.",
+    "verse_ta": "விண்ணகத்திலிருந்து இறங்கிவந்த வாழ்வு தரும் உணவு நானே. இந்த உணவை எவராவது உண்டால் அவர் என்றுமே வாழ்வார்.",
+    "ref_en": "John 6:51",
+    "ref_ta": "யோவான் 6:51"
+  },
+  {
+    "date_id": "04-03",
+    "verse_en": "The souls of the righteous are in the hand of God, and no torment will ever touch them.",
+    "verse_ta": "நேர்மையாளரின் ஆன்மாக்கள் கடவுளின் கையில் இருக்கின்றன. எந்த வேதனையும் அவர்களைத் தீண்டாது.",
+    "ref_en": "Wisdom 3:1",
+    "ref_ta": "ஞானாகமம் 3:1"
+  },
+  {
+    "date_id": "04-04",
+    "verse_en": "My child, when you come to serve the Lord, prepare yourself for testing.",
+    "verse_ta": "மகனே, ஆண்டவருக்குப் பணிபுரிய நீ வந்தால், சோதனையை எதிர்கொள்ளத் தயாராயிரு.",
+    "ref_en": "Sirach 2:1",
+    "ref_ta": "சீராக் 2:1"
+  },
+  {
+    "date_id": "04-05",
+    "verse_en": "And I tell you, you are Peter, and on this rock I will build my church.",
+    "verse_ta": "நீ பேதுரு; இந்தப் பாறையின்மேல் என் திருச்சபையைக் கட்டுவேன்.",
+    "ref_en": "Matthew 16:18",
+    "ref_ta": "மத்தேயு 16:18"
+  },
+  {
+    "date_id": "04-06",
+    "verse_en": "The Lord is my shepherd, I shall not want.",
+    "verse_ta": "ஆண்டவரே என் ஆயர்; எனக்கேதும் குறையில்லை.",
+    "ref_en": "Psalm 23:1",
+    "ref_ta": "திருப்பாடல்கள் 23:1"
+  },
+  {
+    "date_id": "04-07",
+    "verse_en": "Do this in memory of me.",
+    "verse_ta": "இதை என் நினைவாகச் செய்யுங்கள்.",
+    "ref_en": "Luke 22:19",
+    "ref_ta": "லூக்கா 22:19"
+  },
+  {
+    "date_id": "04-08",
+    "verse_en": "Love is patient; love is kind; love is not envious or boastful or arrogant.",
+    "verse_ta": "அன்பு பொறுமையுள்ளது; நன்மை செய்யும்; பொறாமைப்படாது; தற்புகழ்ச்சி கொள்ளாது; இறுமாப்பு அடையாது.",
+    "ref_en": "1 Corinthians 13:4",
+    "ref_ta": "1 கொரிந்தியர் 13:4"
+  },
+  {
+    "date_id": "04-09",
+    "verse_en": "I can do all things through him who strengthens me.",
+    "verse_ta": "எனக்கு வலுவூட்டுகிறவர் வழியாக எல்லாவற்றையும் செய்ய எனக்கு ஆற்றல் உண்டு.",
+    "ref_en": "Philippians 4:13",
+    "ref_ta": "பிலிப்பியர் 4:13"
+  },
+  {
+    "date_id": "04-10",
+    "verse_en": "Peace I leave with you; my peace I give to you.",
+    "verse_ta": "அமைதியை உங்களுக்கு விட்டுச் செல்கிறேன்; என் அமைதியையே உங்களுக்கு அளிக்கிறேன்.",
+    "ref_en": "John 14:27",
+    "ref_ta": "யோவான் 14:27"
+  },
+  {
+    "date_id": "04-11",
+    "verse_en": "Trust in the Lord with all your heart, and do not rely on your own insight.",
+    "verse_ta": "உன் முழு இதயத்தோடு ஆண்டவரை நம்பு; உன் சொந்த அறிவாற்றலைச் சாராதே.",
+    "ref_en": "Proverbs 3:5",
+    "ref_ta": "நீதிமொழிகள் 3:5"
+  },
+  {
+    "date_id": "04-12",
+    "verse_en": "Be strong and courageous; do not be frightened or dismayed, for the Lord your God is with you wherever you go.",
+    "verse_ta": "உனக்குக் கட்டளையிட்டது நான் அல்லவா? வீறு கொள், ௧லங்காதே, திகைக்காதே; நீ செல்லும் இடமெல்லாம் உன் கடவுளாகிய ஆண்டவர் உன்னோடு இருக்கிறார்.",
+    "ref_en": "Joshua 1:9",
+    "ref_ta": "யோசுவா 1:9"
+  },
+  {
+    "date_id": "04-13",
+    "verse_en": "Come to me, all you that are weary and are carrying heavy burdens, and I will give you rest.",
+    "verse_ta": "பெருஞ்சுமை சுமந்து சோர்ந்திருப்பவர்களே, எல்லாரும் என்னிடம் வாருங்கள், நான் உங்களுக்கு இளைப்பாறுதல் தருவேன்.",
+    "ref_en": "Matthew 11:28",
+    "ref_ta": "மத்தேயு 11:28"
+  },
+  {
+    "date_id": "04-14",
+    "verse_en": "My soul magnifies the Lord, and my spirit rejoices in God my Savior.",
+    "verse_ta": "ஆண்டவரை எனது உள்ளம் போற்றிப் பெருமைப்படுத்துகின்றது. என் மீட்பராம் கடவுளை நினைத்து எனது மனம் பேருவகை கொள்கின்றது.",
+    "ref_en": "Luke 1:46-47",
+    "ref_ta": "லூக்கா 1:46-47"
+  },
+  {
+    "date_id": "04-15",
+    "verse_en": "For I know the plans I have for you, declares the Lord, plans for your welfare and not for harm, to give you a future with hope.",
+    "verse_ta": "உங்களுக்குப் பிற்காலமும் நம்பிக்கையும் உண்டாகும் படிக்கு நான் உங்களைப் பற்றி நினைத்திருக்கிற நினைவுகளை அறிவேன் என்று ஆண்டவர் சொல்லுகிறார்.",
+    "ref_en": "Jeremiah 29:11",
+    "ref_ta": "எரேமியா 29:11"
+  },
+  {
+    "date_id": "04-16",
+    "verse_en": "Hail, full of grace, the Lord is with you!",
+    "verse_ta": "அருள் மிகப்பெற்றவரே வாழ்க! ஆண்டவர் உம்மோடு இருக்கிறார்.",
+    "ref_en": "Luke 1:28",
+    "ref_ta": "லூக்கா 1:28"
+  },
+  {
+    "date_id": "04-17",
+    "verse_en": "I am the living bread that came down from heaven. Whoever eats of this bread will live forever.",
+    "verse_ta": "விண்ணகத்திலிருந்து இறங்கிவந்த வாழ்வு தரும் உணவு நானே. இந்த உணவை எவராவது உண்டால் அவர் என்றுமே வாழ்வார்.",
+    "ref_en": "John 6:51",
+    "ref_ta": "யோவான் 6:51"
+  },
+  {
+    "date_id": "04-18",
+    "verse_en": "The souls of the righteous are in the hand of God, and no torment will ever touch them.",
+    "verse_ta": "நேர்மையாளரின் ஆன்மாக்கள் கடவுளின் கையில் இருக்கின்றன. எந்த வேதனையும் அவர்களைத் தீண்டாது.",
+    "ref_en": "Wisdom 3:1",
+    "ref_ta": "ஞானாகமம் 3:1"
+  },
+  {
+    "date_id": "04-19",
+    "verse_en": "My child, when you come to serve the Lord, prepare yourself for testing.",
+    "verse_ta": "மகனே, ஆண்டவருக்குப் பணிபுரிய நீ வந்தால், சோதனையை எதிர்கொள்ளத் தயாராயிரு.",
+    "ref_en": "Sirach 2:1",
+    "ref_ta": "சீராக் 2:1"
+  },
+  {
+    "date_id": "04-20",
+    "verse_en": "And I tell you, you are Peter, and on this rock I will build my church.",
+    "verse_ta": "நீ பேதுரு; இந்தப் பாறையின்மேல் என் திருச்சபையைக் கட்டுவேன்.",
+    "ref_en": "Matthew 16:18",
+    "ref_ta": "மத்தேயு 16:18"
+  },
+  {
+    "date_id": "04-21",
+    "verse_en": "The Lord is my shepherd, I shall not want.",
+    "verse_ta": "ஆண்டவரே என் ஆயர்; எனக்கேதும் குறையில்லை.",
+    "ref_en": "Psalm 23:1",
+    "ref_ta": "திருப்பாடல்கள் 23:1"
+  },
+  {
+    "date_id": "04-22",
+    "verse_en": "Do this in memory of me.",
+    "verse_ta": "இதை என் நினைவாகச் செய்யுங்கள்.",
+    "ref_en": "Luke 22:19",
+    "ref_ta": "லூக்கா 22:19"
+  },
+  {
+    "date_id": "04-23",
+    "verse_en": "Love is patient; love is kind; love is not envious or boastful or arrogant.",
+    "verse_ta": "அன்பு பொறுமையுள்ளது; நன்மை செய்யும்; பொறாமைப்படாது; தற்புகழ்ச்சி கொள்ளாது; இறுமாப்பு அடையாது.",
+    "ref_en": "1 Corinthians 13:4",
+    "ref_ta": "1 கொரிந்தியர் 13:4"
+  },
+  {
+    "date_id": "04-24",
+    "verse_en": "I can do all things through him who strengthens me.",
+    "verse_ta": "எனக்கு வலுவூட்டுகிறவர் வழியாக எல்லாவற்றையும் செய்ய எனக்கு ஆற்றல் உண்டு.",
+    "ref_en": "Philippians 4:13",
+    "ref_ta": "பிலிப்பியர் 4:13"
+  },
+  {
+    "date_id": "04-25",
+    "verse_en": "Peace I leave with you; my peace I give to you.",
+    "verse_ta": "அமைதியை உங்களுக்கு விட்டுச் செல்கிறேன்; என் அமைதியையே உங்களுக்கு அளிக்கிறேன்.",
+    "ref_en": "John 14:27",
+    "ref_ta": "யோவான் 14:27"
+  },
+  {
+    "date_id": "04-26",
+    "verse_en": "Trust in the Lord with all your heart, and do not rely on your own insight.",
+    "verse_ta": "உன் முழு இதயத்தோடு ஆண்டவரை நம்பு; உன் சொந்த அறிவாற்றலைச் சாராதே.",
+    "ref_en": "Proverbs 3:5",
+    "ref_ta": "நீதிமொழிகள் 3:5"
+  },
+  {
+    "date_id": "04-27",
+    "verse_en": "Be strong and courageous; do not be frightened or dismayed, for the Lord your God is with you wherever you go.",
+    "verse_ta": "உனக்குக் கட்டளையிட்டது நான் அல்லவா? வீறு கொள், ௧லங்காதே, திகைக்காதே; நீ செல்லும் இடமெல்லாம் உன் கடவுளாகிய ஆண்டவர் உன்னோடு இருக்கிறார்.",
+    "ref_en": "Joshua 1:9",
+    "ref_ta": "யோசுவா 1:9"
+  },
+  {
+    "date_id": "04-28",
+    "verse_en": "Come to me, all you that are weary and are carrying heavy burdens, and I will give you rest.",
+    "verse_ta": "பெருஞ்சுமை சுமந்து சோர்ந்திருப்பவர்களே, எல்லாரும் என்னிடம் வாருங்கள், நான் உங்களுக்கு இளைப்பாறுதல் தருவேன்.",
+    "ref_en": "Matthew 11:28",
+    "ref_ta": "மத்தேயு 11:28"
+  },
+  {
+    "date_id": "04-29",
+    "verse_en": "My soul magnifies the Lord, and my spirit rejoices in God my Savior.",
+    "verse_ta": "ஆண்டவரை எனது உள்ளம் போற்றிப் பெருமைப்படுத்துகின்றது. என் மீட்பராம் கடவுளை நினைத்து எனது மனம் பேருவகை கொள்கின்றது.",
+    "ref_en": "Luke 1:46-47",
+    "ref_ta": "லூக்கா 1:46-47"
+  },
+  {
+    "date_id": "04-30",
+    "verse_en": "For I know the plans I have for you, declares the Lord, plans for your welfare and not for harm, to give you a future with hope.",
+    "verse_ta": "உங்களுக்குப் பிற்காலமும் நம்பிக்கையும் உண்டாகும் படிக்கு நான் உங்களைப் பற்றி நினைத்திருக்கிற நினைவுகளை அறிவேன் என்று ஆண்டவர் சொல்லுகிறார்.",
+    "ref_en": "Jeremiah 29:11",
+    "ref_ta": "எரேமியா 29:11"
+  },
+  {
+    "date_id": "05-01",
+    "verse_en": "Hail, full of grace, the Lord is with you!",
+    "verse_ta": "அருள் மிகப்பெற்றவரே வாழ்க! ஆண்டவர் உம்மோடு இருக்கிறார்.",
+    "ref_en": "Luke 1:28",
+    "ref_ta": "லூக்கா 1:28"
+  },
+  {
+    "date_id": "05-02",
+    "verse_en": "I am the living bread that came down from heaven. Whoever eats of this bread will live forever.",
+    "verse_ta": "விண்ணகத்திலிருந்து இறங்கிவந்த வாழ்வு தரும் உணவு நானே. இந்த உணவை எவராவது உண்டால் அவர் என்றுமே வாழ்வார்.",
+    "ref_en": "John 6:51",
+    "ref_ta": "யோவான் 6:51"
+  },
+  {
+    "date_id": "05-03",
+    "verse_en": "The souls of the righteous are in the hand of God, and no torment will ever touch them.",
+    "verse_ta": "நேர்மையாளரின் ஆன்மாக்கள் கடவுளின் கையில் இருக்கின்றன. எந்த வேதனையும் அவர்களைத் தீண்டாது.",
+    "ref_en": "Wisdom 3:1",
+    "ref_ta": "ஞானாகமம் 3:1"
+  },
+  {
+    "date_id": "05-04",
+    "verse_en": "My child, when you come to serve the Lord, prepare yourself for testing.",
+    "verse_ta": "மகனே, ஆண்டவருக்குப் பணிபுரிய நீ வந்தால், சோதனையை எதிர்கொள்ளத் தயாராயிரு.",
+    "ref_en": "Sirach 2:1",
+    "ref_ta": "சீராக் 2:1"
+  },
+  {
+    "date_id": "05-05",
+    "verse_en": "And I tell you, you are Peter, and on this rock I will build my church.",
+    "verse_ta": "நீ பேதுரு; இந்தப் பாறையின்மேல் என் திருச்சபையைக் கட்டுவேன்.",
+    "ref_en": "Matthew 16:18",
+    "ref_ta": "மத்தேயு 16:18"
+  },
+  {
+    "date_id": "05-06",
+    "verse_en": "The Lord is my shepherd, I shall not want.",
+    "verse_ta": "ஆண்டவரே என் ஆயர்; எனக்கேதும் குறையில்லை.",
+    "ref_en": "Psalm 23:1",
+    "ref_ta": "திருப்பாடல்கள் 23:1"
+  },
+  {
+    "date_id": "05-07",
+    "verse_en": "Do this in memory of me.",
+    "verse_ta": "இதை என் நினைவாகச் செய்யுங்கள்.",
+    "ref_en": "Luke 22:19",
+    "ref_ta": "லூக்கா 22:19"
+  },
+  {
+    "date_id": "05-08",
+    "verse_en": "Love is patient; love is kind; love is not envious or boastful or arrogant.",
+    "verse_ta": "அன்பு பொறுமையுள்ளது; நன்மை செய்யும்; பொறாமைப்படாது; தற்புகழ்ச்சி கொள்ளாது; இறுமாப்பு அடையாது.",
+    "ref_en": "1 Corinthians 13:4",
+    "ref_ta": "1 கொரிந்தியர் 13:4"
+  },
+  {
+    "date_id": "05-09",
+    "verse_en": "I can do all things through him who strengthens me.",
+    "verse_ta": "எனக்கு வலுவூட்டுகிறவர் வழியாக எல்லாவற்றையும் செய்ய எனக்கு ஆற்றல் உண்டு.",
+    "ref_en": "Philippians 4:13",
+    "ref_ta": "பிலிப்பியர் 4:13"
+  },
+  {
+    "date_id": "05-10",
+    "verse_en": "Peace I leave with you; my peace I give to you.",
+    "verse_ta": "அமைதியை உங்களுக்கு விட்டுச் செல்கிறேன்; என் அமைதியையே உங்களுக்கு அளிக்கிறேன்.",
+    "ref_en": "John 14:27",
+    "ref_ta": "யோவான் 14:27"
+  },
+  {
+    "date_id": "05-11",
+    "verse_en": "Trust in the Lord with all your heart, and do not rely on your own insight.",
+    "verse_ta": "உன் முழு இதயத்தோடு ஆண்டவரை நம்பு; உன் சொந்த அறிவாற்றலைச் சாராதே.",
+    "ref_en": "Proverbs 3:5",
+    "ref_ta": "நீதிமொழிகள் 3:5"
+  },
+  {
+    "date_id": "05-12",
+    "verse_en": "Be strong and courageous; do not be frightened or dismayed, for the Lord your God is with you wherever you go.",
+    "verse_ta": "உனக்குக் கட்டளையிட்டது நான் அல்லவா? வீறு கொள், ௧லங்காதே, திகைக்காதே; நீ செல்லும் இடமெல்லாம் உன் கடவுளாகிய ஆண்டவர் உன்னோடு இருக்கிறார்.",
+    "ref_en": "Joshua 1:9",
+    "ref_ta": "யோசுவா 1:9"
+  },
+  {
+    "date_id": "05-13",
+    "verse_en": "Come to me, all you that are weary and are carrying heavy burdens, and I will give you rest.",
+    "verse_ta": "பெருஞ்சுமை சுமந்து சோர்ந்திருப்பவர்களே, எல்லாரும் என்னிடம் வாருங்கள், நான் உங்களுக்கு இளைப்பாறுதல் தருவேன்.",
+    "ref_en": "Matthew 11:28",
+    "ref_ta": "மத்தேயு 11:28"
+  },
+  {
+    "date_id": "05-14",
+    "verse_en": "My soul magnifies the Lord, and my spirit rejoices in God my Savior.",
+    "verse_ta": "ஆண்டவரை எனது உள்ளம் போற்றிப் பெருமைப்படுத்துகின்றது. என் மீட்பராம் கடவுளை நினைத்து எனது மனம் பேருவகை கொள்கின்றது.",
+    "ref_en": "Luke 1:46-47",
+    "ref_ta": "லூக்கா 1:46-47"
+  },
+  {
+    "date_id": "05-15",
+    "verse_en": "For I know the plans I have for you, declares the Lord, plans for your welfare and not for harm, to give you a future with hope.",
+    "verse_ta": "உங்களுக்குப் பிற்காலமும் நம்பிக்கையும் உண்டாகும் படிக்கு நான் உங்களைப் பற்றி நினைத்திருக்கிற நினைவுகளை அறிவேன் என்று ஆண்டவர் சொல்லுகிறார்.",
+    "ref_en": "Jeremiah 29:11",
+    "ref_ta": "எரேமியா 29:11"
+  },
+  {
+    "date_id": "05-16",
+    "verse_en": "Hail, full of grace, the Lord is with you!",
+    "verse_ta": "அருள் மிகப்பெற்றவரே வாழ்க! ஆண்டவர் உம்மோடு இருக்கிறார்.",
+    "ref_en": "Luke 1:28",
+    "ref_ta": "லூக்கா 1:28"
+  },
+  {
+    "date_id": "05-17",
+    "verse_en": "I am the living bread that came down from heaven. Whoever eats of this bread will live forever.",
+    "verse_ta": "விண்ணகத்திலிருந்து இறங்கிவந்த வாழ்வு தரும் உணவு நானே. இந்த உணவை எவராவது உண்டால் அவர் என்றுமே வாழ்வார்.",
+    "ref_en": "John 6:51",
+    "ref_ta": "யோவான் 6:51"
+  },
+  {
+    "date_id": "05-18",
+    "verse_en": "The souls of the righteous are in the hand of God, and no torment will ever touch them.",
+    "verse_ta": "நேர்மையாளரின் ஆன்மாக்கள் கடவுளின் கையில் இருக்கின்றன. எந்த வேதனையும் அவர்களைத் தீண்டாது.",
+    "ref_en": "Wisdom 3:1",
+    "ref_ta": "ஞானாகமம் 3:1"
+  },
+  {
+    "date_id": "05-19",
+    "verse_en": "My child, when you come to serve the Lord, prepare yourself for testing.",
+    "verse_ta": "மகனே, ஆண்டவருக்குப் பணிபுரிய நீ வந்தால், சோதனையை எதிர்கொள்ளத் தயாராயிரு.",
+    "ref_en": "Sirach 2:1",
+    "ref_ta": "சீராக் 2:1"
+  },
+  {
+    "date_id": "05-20",
+    "verse_en": "And I tell you, you are Peter, and on this rock I will build my church.",
+    "verse_ta": "நீ பேதுரு; இந்தப் பாறையின்மேல் என் திருச்சபையைக் கட்டுவேன்.",
+    "ref_en": "Matthew 16:18",
+    "ref_ta": "மத்தேயு 16:18"
+  },
+  {
+    "date_id": "05-21",
+    "verse_en": "The Lord is my shepherd, I shall not want.",
+    "verse_ta": "ஆண்டவரே என் ஆயர்; எனக்கேதும் குறையில்லை.",
+    "ref_en": "Psalm 23:1",
+    "ref_ta": "திருப்பாடல்கள் 23:1"
+  },
+  {
+    "date_id": "05-22",
+    "verse_en": "Do this in memory of me.",
+    "verse_ta": "இதை என் நினைவாகச் செய்யுங்கள்.",
+    "ref_en": "Luke 22:19",
+    "ref_ta": "லூக்கா 22:19"
+  },
+  {
+    "date_id": "05-23",
+    "verse_en": "Love is patient; love is kind; love is not envious or boastful or arrogant.",
+    "verse_ta": "அன்பு பொறுமையுள்ளது; நன்மை செய்யும்; பொறாமைப்படாது; தற்புகழ்ச்சி கொள்ளாது; இறுமாப்பு அடையாது.",
+    "ref_en": "1 Corinthians 13:4",
+    "ref_ta": "1 கொரிந்தியர் 13:4"
+  },
+  {
+    "date_id": "05-24",
+    "verse_en": "I can do all things through him who strengthens me.",
+    "verse_ta": "எனக்கு வலுவூட்டுகிறவர் வழியாக எல்லாவற்றையும் செய்ய எனக்கு ஆற்றல் உண்டு.",
+    "ref_en": "Philippians 4:13",
+    "ref_ta": "பிலிப்பியர் 4:13"
+  },
+  {
+    "date_id": "05-25",
+    "verse_en": "Peace I leave with you; my peace I give to you.",
+    "verse_ta": "அமைதியை உங்களுக்கு விட்டுச் செல்கிறேன்; என் அமைதியையே உங்களுக்கு அளிக்கிறேன்.",
+    "ref_en": "John 14:27",
+    "ref_ta": "யோவான் 14:27"
+  },
+  {
+    "date_id": "05-26",
+    "verse_en": "Trust in the Lord with all your heart, and do not rely on your own insight.",
+    "verse_ta": "உன் முழு இதயத்தோடு ஆண்டவரை நம்பு; உன் சொந்த அறிவாற்றலைச் சாராதே.",
+    "ref_en": "Proverbs 3:5",
+    "ref_ta": "நீதிமொழிகள் 3:5"
+  },
+  {
+    "date_id": "05-27",
+    "verse_en": "Be strong and courageous; do not be frightened or dismayed, for the Lord your God is with you wherever you go.",
+    "verse_ta": "உனக்குக் கட்டளையிட்டது நான் அல்லவா? வீறு கொள், ௧லங்காதே, திகைக்காதே; நீ செல்லும் இடமெல்லாம் உன் கடவுளாகிய ஆண்டவர் உன்னோடு இருக்கிறார்.",
+    "ref_en": "Joshua 1:9",
+    "ref_ta": "யோசுவா 1:9"
+  },
+  {
+    "date_id": "05-28",
+    "verse_en": "Come to me, all you that are weary and are carrying heavy burdens, and I will give you rest.",
+    "verse_ta": "பெருஞ்சுமை சுமந்து சோர்ந்திருப்பவர்களே, எல்லாரும் என்னிடம் வாருங்கள், நான் உங்களுக்கு இளைப்பாறுதல் தருவேன்.",
+    "ref_en": "Matthew 11:28",
+    "ref_ta": "மத்தேயு 11:28"
+  },
+  {
+    "date_id": "05-29",
+    "verse_en": "My soul magnifies the Lord, and my spirit rejoices in God my Savior.",
+    "verse_ta": "ஆண்டவரை எனது உள்ளம் போற்றிப் பெருமைப்படுத்துகின்றது. என் மீட்பராம் கடவுளை நினைத்து எனது மனம் பேருவகை கொள்கின்றது.",
+    "ref_en": "Luke 1:46-47",
+    "ref_ta": "லூக்கா 1:46-47"
+  },
+  {
+    "date_id": "05-30",
+    "verse_en": "For I know the plans I have for you, declares the Lord, plans for your welfare and not for harm, to give you a future with hope.",
+    "verse_ta": "உங்களுக்குப் பிற்காலமும் நம்பிக்கையும் உண்டாகும் படிக்கு நான் உங்களைப் பற்றி நினைத்திருக்கிற நினைவுகளை அறிவேன் என்று ஆண்டவர் சொல்லுகிறார்.",
+    "ref_en": "Jeremiah 29:11",
+    "ref_ta": "எரேமியா 29:11"
+  },
+  {
+    "date_id": "05-31",
+    "verse_en": "Hail, full of grace, the Lord is with you!",
+    "verse_ta": "அருள் மிகப்பெற்றவரே வாழ்க! ஆண்டவர் உம்மோடு இருக்கிறார்.",
+    "ref_en": "Luke 1:28",
+    "ref_ta": "லூக்கா 1:28"
+  },
+  {
+    "date_id": "06-01",
+    "verse_en": "I am the living bread that came down from heaven. Whoever eats of this bread will live forever.",
+    "verse_ta": "விண்ணகத்திலிருந்து இறங்கிவந்த வாழ்வு தரும் உணவு நானே. இந்த உணவை எவராவது உண்டால் அவர் என்றுமே வாழ்வார்.",
+    "ref_en": "John 6:51",
+    "ref_ta": "யோவான் 6:51"
+  },
+  {
+    "date_id": "06-02",
+    "verse_en": "The souls of the righteous are in the hand of God, and no torment will ever touch them.",
+    "verse_ta": "நேர்மையாளரின் ஆன்மாக்கள் கடவுளின் கையில் இருக்கின்றன. எந்த வேதனையும் அவர்களைத் தீண்டாது.",
+    "ref_en": "Wisdom 3:1",
+    "ref_ta": "ஞானாகமம் 3:1"
+  },
+  {
+    "date_id": "06-03",
+    "verse_en": "My child, when you come to serve the Lord, prepare yourself for testing.",
+    "verse_ta": "மகனே, ஆண்டவருக்குப் பணிபுரிய நீ வந்தால், சோதனையை எதிர்கொள்ளத் தயாராயிரு.",
+    "ref_en": "Sirach 2:1",
+    "ref_ta": "சீராக் 2:1"
+  },
+  {
+    "date_id": "06-04",
+    "verse_en": "And I tell you, you are Peter, and on this rock I will build my church.",
+    "verse_ta": "நீ பேதுரு; இந்தப் பாறையின்மேல் என் திருச்சபையைக் கட்டுவேன்.",
+    "ref_en": "Matthew 16:18",
+    "ref_ta": "மத்தேயு 16:18"
+  },
+  {
+    "date_id": "06-05",
+    "verse_en": "The Lord is my shepherd, I shall not want.",
+    "verse_ta": "ஆண்டவரே என் ஆயர்; எனக்கேதும் குறையில்லை.",
+    "ref_en": "Psalm 23:1",
+    "ref_ta": "திருப்பாடல்கள் 23:1"
+  },
+  {
+    "date_id": "06-06",
+    "verse_en": "Do this in memory of me.",
+    "verse_ta": "இதை என் நினைவாகச் செய்யுங்கள்.",
+    "ref_en": "Luke 22:19",
+    "ref_ta": "லூக்கா 22:19"
+  },
+  {
+    "date_id": "06-07",
+    "verse_en": "Love is patient; love is kind; love is not envious or boastful or arrogant.",
+    "verse_ta": "அன்பு பொறுமையுள்ளது; நன்மை செய்யும்; பொறாமைப்படாது; தற்புகழ்ச்சி கொள்ளாது; இறுமாப்பு அடையாது.",
+    "ref_en": "1 Corinthians 13:4",
+    "ref_ta": "1 கொரிந்தியர் 13:4"
+  },
+  {
+    "date_id": "06-08",
+    "verse_en": "I can do all things through him who strengthens me.",
+    "verse_ta": "எனக்கு வலுவூட்டுகிறவர் வழியாக எல்லாவற்றையும் செய்ய எனக்கு ஆற்றல் உண்டு.",
+    "ref_en": "Philippians 4:13",
+    "ref_ta": "பிலிப்பியர் 4:13"
+  },
+  {
+    "date_id": "06-09",
+    "verse_en": "Peace I leave with you; my peace I give to you.",
+    "verse_ta": "அமைதியை உங்களுக்கு விட்டுச் செல்கிறேன்; என் அமைதியையே உங்களுக்கு அளிக்கிறேன்.",
+    "ref_en": "John 14:27",
+    "ref_ta": "யோவான் 14:27"
+  },
+  {
+    "date_id": "06-10",
+    "verse_en": "Trust in the Lord with all your heart, and do not rely on your own insight.",
+    "verse_ta": "உன் முழு இதயத்தோடு ஆண்டவரை நம்பு; உன் சொந்த அறிவாற்றலைச் சாராதே.",
+    "ref_en": "Proverbs 3:5",
+    "ref_ta": "நீதிமொழிகள் 3:5"
+  },
+  {
+    "date_id": "06-11",
+    "verse_en": "Be strong and courageous; do not be frightened or dismayed, for the Lord your God is with you wherever you go.",
+    "verse_ta": "உனக்குக் கட்டளையிட்டது நான் அல்லவா? வீறு கொள், ௧லங்காதே, திகைக்காதே; நீ செல்லும் இடமெல்லாம் உன் கடவுளாகிய ஆண்டவர் உன்னோடு இருக்கிறார்.",
+    "ref_en": "Joshua 1:9",
+    "ref_ta": "யோசுவா 1:9"
+  },
+  {
+    "date_id": "06-12",
+    "verse_en": "Come to me, all you that are weary and are carrying heavy burdens, and I will give you rest.",
+    "verse_ta": "பெருஞ்சுமை சுமந்து சோர்ந்திருப்பவர்களே, எல்லாரும் என்னிடம் வாருங்கள், நான் உங்களுக்கு இளைப்பாறுதல் தருவேன்.",
+    "ref_en": "Matthew 11:28",
+    "ref_ta": "மத்தேயு 11:28"
+  },
+  {
+    "date_id": "06-13",
+    "verse_en": "My soul magnifies the Lord, and my spirit rejoices in God my Savior.",
+    "verse_ta": "ஆண்டவரை எனது உள்ளம் போற்றிப் பெருமைப்படுத்துகின்றது. என் மீட்பராம் கடவுளை நினைத்து எனது மனம் பேருவகை கொள்கின்றது.",
+    "ref_en": "Luke 1:46-47",
+    "ref_ta": "லூக்கா 1:46-47"
+  },
+  {
+    "date_id": "06-14",
+    "verse_en": "For I know the plans I have for you, declares the Lord, plans for your welfare and not for harm, to give you a future with hope.",
+    "verse_ta": "உங்களுக்குப் பிற்காலமும் நம்பிக்கையும் உண்டாகும் படிக்கு நான் உங்களைப் பற்றி நினைத்திருக்கிற நினைவுகளை அறிவேன் என்று ஆண்டவர் சொல்லுகிறார்.",
+    "ref_en": "Jeremiah 29:11",
+    "ref_ta": "எரேமியா 29:11"
+  },
+  {
+    "date_id": "06-15",
+    "verse_en": "Hail, full of grace, the Lord is with you!",
+    "verse_ta": "அருள் மிகப்பெற்றவரே வாழ்க! ஆண்டவர் உம்மோடு இருக்கிறார்.",
+    "ref_en": "Luke 1:28",
+    "ref_ta": "லூக்கா 1:28"
+  },
+  {
+    "date_id": "06-16",
+    "verse_en": "I am the living bread that came down from heaven. Whoever eats of this bread will live forever.",
+    "verse_ta": "விண்ணகத்திலிருந்து இறங்கிவந்த வாழ்வு தரும் உணவு நானே. இந்த உணவை எவராவது உண்டால் அவர் என்றுமே வாழ்வார்.",
+    "ref_en": "John 6:51",
+    "ref_ta": "யோவான் 6:51"
+  },
+  {
+    "date_id": "06-17",
+    "verse_en": "The souls of the righteous are in the hand of God, and no torment will ever touch them.",
+    "verse_ta": "நேர்மையாளரின் ஆன்மாக்கள் கடவுளின் கையில் இருக்கின்றன. எந்த வேதனையும் அவர்களைத் தீண்டாது.",
+    "ref_en": "Wisdom 3:1",
+    "ref_ta": "ஞானாகமம் 3:1"
+  },
+  {
+    "date_id": "06-18",
+    "verse_en": "My child, when you come to serve the Lord, prepare yourself for testing.",
+    "verse_ta": "மகனே, ஆண்டவருக்குப் பணிபுரிய நீ வந்தால், சோதனையை எதிர்கொள்ளத் தயாராயிரு.",
+    "ref_en": "Sirach 2:1",
+    "ref_ta": "சீராக் 2:1"
+  },
+  {
+    "date_id": "06-19",
+    "verse_en": "And I tell you, you are Peter, and on this rock I will build my church.",
+    "verse_ta": "நீ பேதுரு; இந்தப் பாறையின்மேல் என் திருச்சபையைக் கட்டுவேன்.",
+    "ref_en": "Matthew 16:18",
+    "ref_ta": "மத்தேயு 16:18"
+  },
+  {
+    "date_id": "06-20",
+    "verse_en": "The Lord is my shepherd, I shall not want.",
+    "verse_ta": "ஆண்டவரே என் ஆயர்; எனக்கேதும் குறையில்லை.",
+    "ref_en": "Psalm 23:1",
+    "ref_ta": "திருப்பாடல்கள் 23:1"
+  },
+  {
+    "date_id": "06-21",
+    "verse_en": "Do this in memory of me.",
+    "verse_ta": "இதை என் நினைவாகச் செய்யுங்கள்.",
+    "ref_en": "Luke 22:19",
+    "ref_ta": "லூக்கா 22:19"
+  },
+  {
+    "date_id": "06-22",
+    "verse_en": "Love is patient; love is kind; love is not envious or boastful or arrogant.",
+    "verse_ta": "அன்பு பொறுமையுள்ளது; நன்மை செய்யும்; பொறாமைப்படாது; தற்புகழ்ச்சி கொள்ளாது; இறுமாப்பு அடையாது.",
+    "ref_en": "1 Corinthians 13:4",
+    "ref_ta": "1 கொரிந்தியர் 13:4"
+  },
+  {
+    "date_id": "06-23",
+    "verse_en": "I can do all things through him who strengthens me.",
+    "verse_ta": "எனக்கு வலுவூட்டுகிறவர் வழியாக எல்லாவற்றையும் செய்ய எனக்கு ஆற்றல் உண்டு.",
+    "ref_en": "Philippians 4:13",
+    "ref_ta": "பிலிப்பியர் 4:13"
+  },
+  {
+    "date_id": "06-24",
+    "verse_en": "Peace I leave with you; my peace I give to you.",
+    "verse_ta": "அமைதியை உங்களுக்கு விட்டுச் செல்கிறேன்; என் அமைதியையே உங்களுக்கு அளிக்கிறேன்.",
+    "ref_en": "John 14:27",
+    "ref_ta": "யோவான் 14:27"
+  },
+  {
+    "date_id": "06-25",
+    "verse_en": "Trust in the Lord with all your heart, and do not rely on your own insight.",
+    "verse_ta": "உன் முழு இதயத்தோடு ஆண்டவரை நம்பு; உன் சொந்த அறிவாற்றலைச் சாராதே.",
+    "ref_en": "Proverbs 3:5",
+    "ref_ta": "நீதிமொழிகள் 3:5"
+  },
+  {
+    "date_id": "06-26",
+    "verse_en": "Be strong and courageous; do not be frightened or dismayed, for the Lord your God is with you wherever you go.",
+    "verse_ta": "உனக்குக் கட்டளையிட்டது நான் அல்லவா? வீறு கொள், ௧லங்காதே, திகைக்காதே; நீ செல்லும் இடமெல்லாம் உன் கடவுளாகிய ஆண்டவர் உன்னோடு இருக்கிறார்.",
+    "ref_en": "Joshua 1:9",
+    "ref_ta": "யோசுவா 1:9"
+  },
+  {
+    "date_id": "06-27",
+    "verse_en": "Come to me, all you that are weary and are carrying heavy burdens, and I will give you rest.",
+    "verse_ta": "பெருஞ்சுமை சுமந்து சோர்ந்திருப்பவர்களே, எல்லாரும் என்னிடம் வாருங்கள், நான் உங்களுக்கு இளைப்பாறுதல் தருவேன்.",
+    "ref_en": "Matthew 11:28",
+    "ref_ta": "மத்தேயு 11:28"
+  },
+  {
+    "date_id": "06-28",
+    "verse_en": "My soul magnifies the Lord, and my spirit rejoices in God my Savior.",
+    "verse_ta": "ஆண்டவரை எனது உள்ளம் போற்றிப் பெருமைப்படுத்துகின்றது. என் மீட்பராம் கடவுளை நினைத்து எனது மனம் பேருவகை கொள்கின்றது.",
+    "ref_en": "Luke 1:46-47",
+    "ref_ta": "லூக்கா 1:46-47"
+  },
+  {
+    "date_id": "06-29",
+    "verse_en": "For I know the plans I have for you, declares the Lord, plans for your welfare and not for harm, to give you a future with hope.",
+    "verse_ta": "உங்களுக்குப் பிற்காலமும் நம்பிக்கையும் உண்டாகும் படிக்கு நான் உங்களைப் பற்றி நினைத்திருக்கிற நினைவுகளை அறிவேன் என்று ஆண்டவர் சொல்லுகிறார்.",
+    "ref_en": "Jeremiah 29:11",
+    "ref_ta": "எரேமியா 29:11"
+  },
+  {
+    "date_id": "06-30",
+    "verse_en": "Hail, full of grace, the Lord is with you!",
+    "verse_ta": "அருள் மிகப்பெற்றவரே வாழ்க! ஆண்டவர் உம்மோடு இருக்கிறார்.",
+    "ref_en": "Luke 1:28",
+    "ref_ta": "லூக்கா 1:28"
+  },
+  {
+    "date_id": "07-01",
+    "verse_en": "I am the living bread that came down from heaven. Whoever eats of this bread will live forever.",
+    "verse_ta": "விண்ணகத்திலிருந்து இறங்கிவந்த வாழ்வு தரும் உணவு நானே. இந்த உணவை எவராவது உண்டால் அவர் என்றுமே வாழ்வார்.",
+    "ref_en": "John 6:51",
+    "ref_ta": "யோவான் 6:51"
+  },
+  {
+    "date_id": "07-02",
+    "verse_en": "The souls of the righteous are in the hand of God, and no torment will ever touch them.",
+    "verse_ta": "நேர்மையாளரின் ஆன்மாக்கள் கடவுளின் கையில் இருக்கின்றன. எந்த வேதனையும் அவர்களைத் தீண்டாது.",
+    "ref_en": "Wisdom 3:1",
+    "ref_ta": "ஞானாகமம் 3:1"
+  },
+  {
+    "date_id": "07-03",
+    "verse_en": "My child, when you come to serve the Lord, prepare yourself for testing.",
+    "verse_ta": "மகனே, ஆண்டவருக்குப் பணிபுரிய நீ வந்தால், சோதனையை எதிர்கொள்ளத் தயாராயிரு.",
+    "ref_en": "Sirach 2:1",
+    "ref_ta": "சீராக் 2:1"
+  },
+  {
+    "date_id": "07-04",
+    "verse_en": "And I tell you, you are Peter, and on this rock I will build my church.",
+    "verse_ta": "நீ பேதுரு; இந்தப் பாறையின்மேல் என் திருச்சபையைக் கட்டுவேன்.",
+    "ref_en": "Matthew 16:18",
+    "ref_ta": "மத்தேயு 16:18"
+  },
+  {
+    "date_id": "07-05",
+    "verse_en": "The Lord is my shepherd, I shall not want.",
+    "verse_ta": "ஆண்டவரே என் ஆயர்; எனக்கேதும் குறையில்லை.",
+    "ref_en": "Psalm 23:1",
+    "ref_ta": "திருப்பாடல்கள் 23:1"
+  },
+  {
+    "date_id": "07-06",
+    "verse_en": "Do this in memory of me.",
+    "verse_ta": "இதை என் நினைவாகச் செய்யுங்கள்.",
+    "ref_en": "Luke 22:19",
+    "ref_ta": "லூக்கா 22:19"
+  },
+  {
+    "date_id": "07-07",
+    "verse_en": "Love is patient; love is kind; love is not envious or boastful or arrogant.",
+    "verse_ta": "அன்பு பொறுமையுள்ளது; நன்மை செய்யும்; பொறாமைப்படாது; தற்புகழ்ச்சி கொள்ளாது; இறுமாப்பு அடையாது.",
+    "ref_en": "1 Corinthians 13:4",
+    "ref_ta": "1 கொரிந்தியர் 13:4"
+  },
+  {
+    "date_id": "07-08",
+    "verse_en": "I can do all things through him who strengthens me.",
+    "verse_ta": "எனக்கு வலுவூட்டுகிறவர் வழியாக எல்லாவற்றையும் செய்ய எனக்கு ஆற்றல் உண்டு.",
+    "ref_en": "Philippians 4:13",
+    "ref_ta": "பிலிப்பியர் 4:13"
+  },
+  {
+    "date_id": "07-09",
+    "verse_en": "Peace I leave with you; my peace I give to you.",
+    "verse_ta": "அமைதியை உங்களுக்கு விட்டுச் செல்கிறேன்; என் அமைதியையே உங்களுக்கு அளிக்கிறேன்.",
+    "ref_en": "John 14:27",
+    "ref_ta": "யோவான் 14:27"
+  },
+  {
+    "date_id": "07-10",
+    "verse_en": "Trust in the Lord with all your heart, and do not rely on your own insight.",
+    "verse_ta": "உன் முழு இதயத்தோடு ஆண்டவரை நம்பு; உன் சொந்த அறிவாற்றலைச் சாராதே.",
+    "ref_en": "Proverbs 3:5",
+    "ref_ta": "நீதிமொழிகள் 3:5"
+  },
+  {
+    "date_id": "07-11",
+    "verse_en": "Be strong and courageous; do not be frightened or dismayed, for the Lord your God is with you wherever you go.",
+    "verse_ta": "உனக்குக் கட்டளையிட்டது நான் அல்லவா? வீறு கொள், ௧லங்காதே, திகைக்காதே; நீ செல்லும் இடமெல்லாம் உன் கடவுளாகிய ஆண்டவர் உன்னோடு இருக்கிறார்.",
+    "ref_en": "Joshua 1:9",
+    "ref_ta": "யோசுவா 1:9"
+  },
+  {
+    "date_id": "07-12",
+    "verse_en": "Come to me, all you that are weary and are carrying heavy burdens, and I will give you rest.",
+    "verse_ta": "பெருஞ்சுமை சுமந்து சோர்ந்திருப்பவர்களே, எல்லாரும் என்னிடம் வாருங்கள், நான் உங்களுக்கு இளைப்பாறுதல் தருவேன்.",
+    "ref_en": "Matthew 11:28",
+    "ref_ta": "மத்தேயு 11:28"
+  },
+  {
+    "date_id": "07-13",
+    "verse_en": "My soul magnifies the Lord, and my spirit rejoices in God my Savior.",
+    "verse_ta": "ஆண்டவரை எனது உள்ளம் போற்றிப் பெருமைப்படுத்துகின்றது. என் மீட்பராம் கடவுளை நினைத்து எனது மனம் பேருவகை கொள்கின்றது.",
+    "ref_en": "Luke 1:46-47",
+    "ref_ta": "லூக்கா 1:46-47"
+  },
+  {
+    "date_id": "07-14",
+    "verse_en": "For I know the plans I have for you, declares the Lord, plans for your welfare and not for harm, to give you a future with hope.",
+    "verse_ta": "உங்களுக்குப் பிற்காலமும் நம்பிக்கையும் உண்டாகும் படிக்கு நான் உங்களைப் பற்றி நினைத்திருக்கிற நினைவுகளை அறிவேன் என்று ஆண்டவர் சொல்லுகிறார்.",
+    "ref_en": "Jeremiah 29:11",
+    "ref_ta": "எரேமியா 29:11"
+  },
+  {
+    "date_id": "07-15",
+    "verse_en": "Hail, full of grace, the Lord is with you!",
+    "verse_ta": "அருள் மிகப்பெற்றவரே வாழ்க! ஆண்டவர் உம்மோடு இருக்கிறார்.",
+    "ref_en": "Luke 1:28",
+    "ref_ta": "லூக்கா 1:28"
+  },
+  {
+    "date_id": "07-16",
+    "verse_en": "I am the living bread that came down from heaven. Whoever eats of this bread will live forever.",
+    "verse_ta": "விண்ணகத்திலிருந்து இறங்கிவந்த வாழ்வு தரும் உணவு நானே. இந்த உணவை எவராவது உண்டால் அவர் என்றுமே வாழ்வார்.",
+    "ref_en": "John 6:51",
+    "ref_ta": "யோவான் 6:51"
+  },
+  {
+    "date_id": "07-17",
+    "verse_en": "The souls of the righteous are in the hand of God, and no torment will ever touch them.",
+    "verse_ta": "நேர்மையாளரின் ஆன்மாக்கள் கடவுளின் கையில் இருக்கின்றன. எந்த வேதனையும் அவர்களைத் தீண்டாது.",
+    "ref_en": "Wisdom 3:1",
+    "ref_ta": "ஞானாகமம் 3:1"
+  },
+  {
+    "date_id": "07-18",
+    "verse_en": "My child, when you come to serve the Lord, prepare yourself for testing.",
+    "verse_ta": "மகனே, ஆண்டவருக்குப் பணிபுரிய நீ வந்தால், சோதனையை எதிர்கொள்ளத் தயாராயிரு.",
+    "ref_en": "Sirach 2:1",
+    "ref_ta": "சீராக் 2:1"
+  },
+  {
+    "date_id": "07-19",
+    "verse_en": "And I tell you, you are Peter, and on this rock I will build my church.",
+    "verse_ta": "நீ பேதுரு; இந்தப் பாறையின்மேல் என் திருச்சபையைக் கட்டுவேன்.",
+    "ref_en": "Matthew 16:18",
+    "ref_ta": "மத்தேயு 16:18"
+  },
+  {
+    "date_id": "07-20",
+    "verse_en": "The Lord is my shepherd, I shall not want.",
+    "verse_ta": "ஆண்டவரே என் ஆயர்; எனக்கேதும் குறையில்லை.",
+    "ref_en": "Psalm 23:1",
+    "ref_ta": "திருப்பாடல்கள் 23:1"
+  },
+  {
+    "date_id": "07-21",
+    "verse_en": "Do this in memory of me.",
+    "verse_ta": "இதை என் நினைவாகச் செய்யுங்கள்.",
+    "ref_en": "Luke 22:19",
+    "ref_ta": "லூக்கா 22:19"
+  },
+  {
+    "date_id": "07-22",
+    "verse_en": "Love is patient; love is kind; love is not envious or boastful or arrogant.",
+    "verse_ta": "அன்பு பொறுமையுள்ளது; நன்மை செய்யும்; பொறாமைப்படாது; தற்புகழ்ச்சி கொள்ளாது; இறுமாப்பு அடையாது.",
+    "ref_en": "1 Corinthians 13:4",
+    "ref_ta": "1 கொரிந்தியர் 13:4"
+  },
+  {
+    "date_id": "07-23",
+    "verse_en": "I can do all things through him who strengthens me.",
+    "verse_ta": "எனக்கு வலுவூட்டுகிறவர் வழியாக எல்லாவற்றையும் செய்ய எனக்கு ஆற்றல் உண்டு.",
+    "ref_en": "Philippians 4:13",
+    "ref_ta": "பிலிப்பியர் 4:13"
+  },
+  {
+    "date_id": "07-24",
+    "verse_en": "Peace I leave with you; my peace I give to you.",
+    "verse_ta": "அமைதியை உங்களுக்கு விட்டுச் செல்கிறேன்; என் அமைதியையே உங்களுக்கு அளிக்கிறேன்.",
+    "ref_en": "John 14:27",
+    "ref_ta": "யோவான் 14:27"
+  },
+  {
+    "date_id": "07-25",
+    "verse_en": "Trust in the Lord with all your heart, and do not rely on your own insight.",
+    "verse_ta": "உன் முழு இதயத்தோடு ஆண்டவரை நம்பு; உன் சொந்த அறிவாற்றலைச் சாராதே.",
+    "ref_en": "Proverbs 3:5",
+    "ref_ta": "நீதிமொழிகள் 3:5"
+  },
+  {
+    "date_id": "07-26",
+    "verse_en": "Be strong and courageous; do not be frightened or dismayed, for the Lord your God is with you wherever you go.",
+    "verse_ta": "உனக்குக் கட்டளையிட்டது நான் அல்லவா? வீறு கொள், ௧லங்காதே, திகைக்காதே; நீ செல்லும் இடமெல்லாம் உன் கடவுளாகிய ஆண்டவர் உன்னோடு இருக்கிறார்.",
+    "ref_en": "Joshua 1:9",
+    "ref_ta": "யோசுவா 1:9"
+  },
+  {
+    "date_id": "07-27",
+    "verse_en": "Come to me, all you that are weary and are carrying heavy burdens, and I will give you rest.",
+    "verse_ta": "பெருஞ்சுமை சுமந்து சோர்ந்திருப்பவர்களே, எல்லாரும் என்னிடம் வாருங்கள், நான் உங்களுக்கு இளைப்பாறுதல் தருவேன்.",
+    "ref_en": "Matthew 11:28",
+    "ref_ta": "மத்தேயு 11:28"
+  },
+  {
+    "date_id": "07-28",
+    "verse_en": "My soul magnifies the Lord, and my spirit rejoices in God my Savior.",
+    "verse_ta": "ஆண்டவரை எனது உள்ளம் போற்றிப் பெருமைப்படுத்துகின்றது. என் மீட்பராம் கடவுளை நினைத்து எனது மனம் பேருவகை கொள்கின்றது.",
+    "ref_en": "Luke 1:46-47",
+    "ref_ta": "லூக்கா 1:46-47"
+  },
+  {
+    "date_id": "07-29",
+    "verse_en": "For I know the plans I have for you, declares the Lord, plans for your welfare and not for harm, to give you a future with hope.",
+    "verse_ta": "உங்களுக்குப் பிற்காலமும் நம்பிக்கையும் உண்டாகும் படிக்கு நான் உங்களைப் பற்றி நினைத்திருக்கிற நினைவுகளை அறிவேன் என்று ஆண்டவர் சொல்லுகிறார்.",
+    "ref_en": "Jeremiah 29:11",
+    "ref_ta": "எரேமியா 29:11"
+  },
+  {
+    "date_id": "07-30",
+    "verse_en": "Hail, full of grace, the Lord is with you!",
+    "verse_ta": "அருள் மிகப்பெற்றவரே வாழ்க! ஆண்டவர் உம்மோடு இருக்கிறார்.",
+    "ref_en": "Luke 1:28",
+    "ref_ta": "லூக்கா 1:28"
+  },
+  {
+    "date_id": "07-31",
+    "verse_en": "I am the living bread that came down from heaven. Whoever eats of this bread will live forever.",
+    "verse_ta": "விண்ணகத்திலிருந்து இறங்கிவந்த வாழ்வு தரும் உணவு நானே. இந்த உணவை எவராவது உண்டால் அவர் என்றுமே வாழ்வார்.",
+    "ref_en": "John 6:51",
+    "ref_ta": "யோவான் 6:51"
+  },
+  {
+    "date_id": "08-01",
+    "verse_en": "The souls of the righteous are in the hand of God, and no torment will ever touch them.",
+    "verse_ta": "நேர்மையாளரின் ஆன்மாக்கள் கடவுளின் கையில் இருக்கின்றன. எந்த வேதனையும் அவர்களைத் தீண்டாது.",
+    "ref_en": "Wisdom 3:1",
+    "ref_ta": "ஞானாகமம் 3:1"
+  },
+  {
+    "date_id": "08-02",
+    "verse_en": "My child, when you come to serve the Lord, prepare yourself for testing.",
+    "verse_ta": "மகனே, ஆண்டவருக்குப் பணிபுரிய நீ வந்தால், சோதனையை எதிர்கொள்ளத் தயாராயிரு.",
+    "ref_en": "Sirach 2:1",
+    "ref_ta": "சீராக் 2:1"
+  },
+  {
+    "date_id": "08-03",
+    "verse_en": "And I tell you, you are Peter, and on this rock I will build my church.",
+    "verse_ta": "நீ பேதுரு; இந்தப் பாறையின்மேல் என் திருச்சபையைக் கட்டுவேன்.",
+    "ref_en": "Matthew 16:18",
+    "ref_ta": "மத்தேயு 16:18"
+  },
+  {
+    "date_id": "08-04",
+    "verse_en": "The Lord is my shepherd, I shall not want.",
+    "verse_ta": "ஆண்டவரே என் ஆயர்; எனக்கேதும் குறையில்லை.",
+    "ref_en": "Psalm 23:1",
+    "ref_ta": "திருப்பாடல்கள் 23:1"
+  },
+  {
+    "date_id": "08-05",
+    "verse_en": "Do this in memory of me.",
+    "verse_ta": "இதை என் நினைவாகச் செய்யுங்கள்.",
+    "ref_en": "Luke 22:19",
+    "ref_ta": "லூக்கா 22:19"
+  },
+  {
+    "date_id": "08-06",
+    "verse_en": "Love is patient; love is kind; love is not envious or boastful or arrogant.",
+    "verse_ta": "அன்பு பொறுமையுள்ளது; நன்மை செய்யும்; பொறாமைப்படாது; தற்புகழ்ச்சி கொள்ளாது; இறுமாப்பு அடையாது.",
+    "ref_en": "1 Corinthians 13:4",
+    "ref_ta": "1 கொரிந்தியர் 13:4"
+  },
+  {
+    "date_id": "08-07",
+    "verse_en": "I can do all things through him who strengthens me.",
+    "verse_ta": "எனக்கு வலுவூட்டுகிறவர் வழியாக எல்லாவற்றையும் செய்ய எனக்கு ஆற்றல் உண்டு.",
+    "ref_en": "Philippians 4:13",
+    "ref_ta": "பிலிப்பியர் 4:13"
+  },
+  {
+    "date_id": "08-08",
+    "verse_en": "Peace I leave with you; my peace I give to you.",
+    "verse_ta": "அமைதியை உங்களுக்கு விட்டுச் செல்கிறேன்; என் அமைதியையே உங்களுக்கு அளிக்கிறேன்.",
+    "ref_en": "John 14:27",
+    "ref_ta": "யோவான் 14:27"
+  },
+  {
+    "date_id": "08-09",
+    "verse_en": "Trust in the Lord with all your heart, and do not rely on your own insight.",
+    "verse_ta": "உன் முழு இதயத்தோடு ஆண்டவரை நம்பு; உன் சொந்த அறிவாற்றலைச் சாராதே.",
+    "ref_en": "Proverbs 3:5",
+    "ref_ta": "நீதிமொழிகள் 3:5"
+  },
+  {
+    "date_id": "08-10",
+    "verse_en": "Be strong and courageous; do not be frightened or dismayed, for the Lord your God is with you wherever you go.",
+    "verse_ta": "உனக்குக் கட்டளையிட்டது நான் அல்லவா? வீறு கொள், ௧லங்காதே, திகைக்காதே; நீ செல்லும் இடமெல்லாம் உன் கடவுளாகிய ஆண்டவர் உன்னோடு இருக்கிறார்.",
+    "ref_en": "Joshua 1:9",
+    "ref_ta": "யோசுவா 1:9"
+  },
+  {
+    "date_id": "08-11",
+    "verse_en": "Come to me, all you that are weary and are carrying heavy burdens, and I will give you rest.",
+    "verse_ta": "பெருஞ்சுமை சுமந்து சோர்ந்திருப்பவர்களே, எல்லாரும் என்னிடம் வாருங்கள், நான் உங்களுக்கு இளைப்பாறுதல் தருவேன்.",
+    "ref_en": "Matthew 11:28",
+    "ref_ta": "மத்தேயு 11:28"
+  },
+  {
+    "date_id": "08-12",
+    "verse_en": "My soul magnifies the Lord, and my spirit rejoices in God my Savior.",
+    "verse_ta": "ஆண்டவரை எனது உள்ளம் போற்றிப் பெருமைப்படுத்துகின்றது. என் மீட்பராம் கடவுளை நினைத்து எனது மனம் பேருவகை கொள்கின்றது.",
+    "ref_en": "Luke 1:46-47",
+    "ref_ta": "லூக்கா 1:46-47"
+  },
+  {
+    "date_id": "08-13",
+    "verse_en": "For I know the plans I have for you, declares the Lord, plans for your welfare and not for harm, to give you a future with hope.",
+    "verse_ta": "உங்களுக்குப் பிற்காலமும் நம்பிக்கையும் உண்டாகும் படிக்கு நான் உங்களைப் பற்றி நினைத்திருக்கிற நினைவுகளை அறிவேன் என்று ஆண்டவர் சொல்லுகிறார்.",
+    "ref_en": "Jeremiah 29:11",
+    "ref_ta": "எரேமியா 29:11"
+  },
+  {
+    "date_id": "08-14",
+    "verse_en": "Hail, full of grace, the Lord is with you!",
+    "verse_ta": "அருள் மிகப்பெற்றவரே வாழ்க! ஆண்டவர் உம்மோடு இருக்கிறார்.",
+    "ref_en": "Luke 1:28",
+    "ref_ta": "லூக்கா 1:28"
+  },
+  {
+    "date_id": "08-15",
+    "verse_en": "I am the living bread that came down from heaven. Whoever eats of this bread will live forever.",
+    "verse_ta": "விண்ணகத்திலிருந்து இறங்கிவந்த வாழ்வு தரும் உணவு நானே. இந்த உணவை எவராவது உண்டால் அவர் என்றுமே வாழ்வார்.",
+    "ref_en": "John 6:51",
+    "ref_ta": "யோவான் 6:51"
+  },
+  {
+    "date_id": "08-16",
+    "verse_en": "The souls of the righteous are in the hand of God, and no torment will ever touch them.",
+    "verse_ta": "நேர்மையாளரின் ஆன்மாக்கள் கடவுளின் கையில் இருக்கின்றன. எந்த வேதனையும் அவர்களைத் தீண்டாது.",
+    "ref_en": "Wisdom 3:1",
+    "ref_ta": "ஞானாகமம் 3:1"
+  },
+  {
+    "date_id": "08-17",
+    "verse_en": "My child, when you come to serve the Lord, prepare yourself for testing.",
+    "verse_ta": "மகனே, ஆண்டவருக்குப் பணிபுரிய நீ வந்தால், சோதனையை எதிர்கொள்ளத் தயாராயிரு.",
+    "ref_en": "Sirach 2:1",
+    "ref_ta": "சீராக் 2:1"
+  },
+  {
+    "date_id": "08-18",
+    "verse_en": "And I tell you, you are Peter, and on this rock I will build my church.",
+    "verse_ta": "நீ பேதுரு; இந்தப் பாறையின்மேல் என் திருச்சபையைக் கட்டுவேன்.",
+    "ref_en": "Matthew 16:18",
+    "ref_ta": "மத்தேயு 16:18"
+  },
+  {
+    "date_id": "08-19",
+    "verse_en": "The Lord is my shepherd, I shall not want.",
+    "verse_ta": "ஆண்டவரே என் ஆயர்; எனக்கேதும் குறையில்லை.",
+    "ref_en": "Psalm 23:1",
+    "ref_ta": "திருப்பாடல்கள் 23:1"
+  },
+  {
+    "date_id": "08-20",
+    "verse_en": "Do this in memory of me.",
+    "verse_ta": "இதை என் நினைவாகச் செய்யுங்கள்.",
+    "ref_en": "Luke 22:19",
+    "ref_ta": "லூக்கா 22:19"
+  },
+  {
+    "date_id": "08-21",
+    "verse_en": "Love is patient; love is kind; love is not envious or boastful or arrogant.",
+    "verse_ta": "அன்பு பொறுமையுள்ளது; நன்மை செய்யும்; பொறாமைப்படாது; தற்புகழ்ச்சி கொள்ளாது; இறுமாப்பு அடையாது.",
+    "ref_en": "1 Corinthians 13:4",
+    "ref_ta": "1 கொரிந்தியர் 13:4"
+  },
+  {
+    "date_id": "08-22",
+    "verse_en": "I can do all things through him who strengthens me.",
+    "verse_ta": "எனக்கு வலுவூட்டுகிறவர் வழியாக எல்லாவற்றையும் செய்ய எனக்கு ஆற்றல் உண்டு.",
+    "ref_en": "Philippians 4:13",
+    "ref_ta": "பிலிப்பியர் 4:13"
+  },
+  {
+    "date_id": "08-23",
+    "verse_en": "Peace I leave with you; my peace I give to you.",
+    "verse_ta": "அமைதியை உங்களுக்கு விட்டுச் செல்கிறேன்; என் அமைதியையே உங்களுக்கு அளிக்கிறேன்.",
+    "ref_en": "John 14:27",
+    "ref_ta": "யோவான் 14:27"
+  },
+  {
+    "date_id": "08-24",
+    "verse_en": "Trust in the Lord with all your heart, and do not rely on your own insight.",
+    "verse_ta": "உன் முழு இதயத்தோடு ஆண்டவரை நம்பு; உன் சொந்த அறிவாற்றலைச் சாராதே.",
+    "ref_en": "Proverbs 3:5",
+    "ref_ta": "நீதிமொழிகள் 3:5"
+  },
+  {
+    "date_id": "08-25",
+    "verse_en": "Be strong and courageous; do not be frightened or dismayed, for the Lord your God is with you wherever you go.",
+    "verse_ta": "உனக்குக் கட்டளையிட்டது நான் அல்லவா? வீறு கொள், ௧லங்காதே, திகைக்காதே; நீ செல்லும் இடமெல்லாம் உன் கடவுளாகிய ஆண்டவர் உன்னோடு இருக்கிறார்.",
+    "ref_en": "Joshua 1:9",
+    "ref_ta": "யோசுவா 1:9"
+  },
+  {
+    "date_id": "08-26",
+    "verse_en": "Come to me, all you that are weary and are carrying heavy burdens, and I will give you rest.",
+    "verse_ta": "பெருஞ்சுமை சுமந்து சோர்ந்திருப்பவர்களே, எல்லாரும் என்னிடம் வாருங்கள், நான் உங்களுக்கு இளைப்பாறுதல் தருவேன்.",
+    "ref_en": "Matthew 11:28",
+    "ref_ta": "மத்தேயு 11:28"
+  },
+  {
+    "date_id": "08-27",
+    "verse_en": "My soul magnifies the Lord, and my spirit rejoices in God my Savior.",
+    "verse_ta": "ஆண்டவரை எனது உள்ளம் போற்றிப் பெருமைப்படுத்துகின்றது. என் மீட்பராம் கடவுளை நினைத்து எனது மனம் பேருவகை கொள்கின்றது.",
+    "ref_en": "Luke 1:46-47",
+    "ref_ta": "லூக்கா 1:46-47"
+  },
+  {
+    "date_id": "08-28",
+    "verse_en": "For I know the plans I have for you, declares the Lord, plans for your welfare and not for harm, to give you a future with hope.",
+    "verse_ta": "உங்களுக்குப் பிற்காலமும் நம்பிக்கையும் உண்டாகும் படிக்கு நான் உங்களைப் பற்றி நினைத்திருக்கிற நினைவுகளை அறிவேன் என்று ஆண்டவர் சொல்லுகிறார்.",
+    "ref_en": "Jeremiah 29:11",
+    "ref_ta": "எரேமியா 29:11"
+  },
+  {
+    "date_id": "08-29",
+    "verse_en": "Hail, full of grace, the Lord is with you!",
+    "verse_ta": "அருள் மிகப்பெற்றவரே வாழ்க! ஆண்டவர் உம்மோடு இருக்கிறார்.",
+    "ref_en": "Luke 1:28",
+    "ref_ta": "லூக்கா 1:28"
+  },
+  {
+    "date_id": "08-30",
+    "verse_en": "I am the living bread that came down from heaven. Whoever eats of this bread will live forever.",
+    "verse_ta": "விண்ணகத்திலிருந்து இறங்கிவந்த வாழ்வு தரும் உணவு நானே. இந்த உணவை எவராவது உண்டால் அவர் என்றுமே வாழ்வார்.",
+    "ref_en": "John 6:51",
+    "ref_ta": "யோவான் 6:51"
+  },
+  {
+    "date_id": "08-31",
+    "verse_en": "The souls of the righteous are in the hand of God, and no torment will ever touch them.",
+    "verse_ta": "நேர்மையாளரின் ஆன்மாக்கள் கடவுளின் கையில் இருக்கின்றன. எந்த வேதனையும் அவர்களைத் தீண்டாது.",
+    "ref_en": "Wisdom 3:1",
+    "ref_ta": "ஞானாகமம் 3:1"
+  },
+  {
+    "date_id": "09-01",
+    "verse_en": "My child, when you come to serve the Lord, prepare yourself for testing.",
+    "verse_ta": "மகனே, ஆண்டவருக்குப் பணிபுரிய நீ வந்தால், சோதனையை எதிர்கொள்ளத் தயாராயிரு.",
+    "ref_en": "Sirach 2:1",
+    "ref_ta": "சீராக் 2:1"
+  },
+  {
+    "date_id": "09-02",
+    "verse_en": "And I tell you, you are Peter, and on this rock I will build my church.",
+    "verse_ta": "நீ பேதுரு; இந்தப் பாறையின்மேல் என் திருச்சபையைக் கட்டுவேன்.",
+    "ref_en": "Matthew 16:18",
+    "ref_ta": "மத்தேயு 16:18"
+  },
+  {
+    "date_id": "09-03",
+    "verse_en": "The Lord is my shepherd, I shall not want.",
+    "verse_ta": "ஆண்டவரே என் ஆயர்; எனக்கேதும் குறையில்லை.",
+    "ref_en": "Psalm 23:1",
+    "ref_ta": "திருப்பாடல்கள் 23:1"
+  },
+  {
+    "date_id": "09-04",
+    "verse_en": "Do this in memory of me.",
+    "verse_ta": "இதை என் நினைவாகச் செய்யுங்கள்.",
+    "ref_en": "Luke 22:19",
+    "ref_ta": "லூக்கா 22:19"
+  },
+  {
+    "date_id": "09-05",
+    "verse_en": "Love is patient; love is kind; love is not envious or boastful or arrogant.",
+    "verse_ta": "அன்பு பொறுமையுள்ளது; நன்மை செய்யும்; பொறாமைப்படாது; தற்புகழ்ச்சி கொள்ளாது; இறுமாப்பு அடையாது.",
+    "ref_en": "1 Corinthians 13:4",
+    "ref_ta": "1 கொரிந்தியர் 13:4"
+  },
+  {
+    "date_id": "09-06",
+    "verse_en": "I can do all things through him who strengthens me.",
+    "verse_ta": "எனக்கு வலுவூட்டுகிறவர் வழியாக எல்லாவற்றையும் செய்ய எனக்கு ஆற்றல் உண்டு.",
+    "ref_en": "Philippians 4:13",
+    "ref_ta": "பிலிப்பியர் 4:13"
+  },
+  {
+    "date_id": "09-07",
+    "verse_en": "Peace I leave with you; my peace I give to you.",
+    "verse_ta": "அமைதியை உங்களுக்கு விட்டுச் செல்கிறேன்; என் அமைதியையே உங்களுக்கு அளிக்கிறேன்.",
+    "ref_en": "John 14:27",
+    "ref_ta": "யோவான் 14:27"
+  },
+  {
+    "date_id": "09-08",
+    "verse_en": "Trust in the Lord with all your heart, and do not rely on your own insight.",
+    "verse_ta": "உன் முழு இதயத்தோடு ஆண்டவரை நம்பு; உன் சொந்த அறிவாற்றலைச் சாராதே.",
+    "ref_en": "Proverbs 3:5",
+    "ref_ta": "நீதிமொழிகள் 3:5"
+  },
+  {
+    "date_id": "09-09",
+    "verse_en": "Be strong and courageous; do not be frightened or dismayed, for the Lord your God is with you wherever you go.",
+    "verse_ta": "உனக்குக் கட்டளையிட்டது நான் அல்லவா? வீறு கொள், ௧லங்காதே, திகைக்காதே; நீ செல்லும் இடமெல்லாம் உன் கடவுளாகிய ஆண்டவர் உன்னோடு இருக்கிறார்.",
+    "ref_en": "Joshua 1:9",
+    "ref_ta": "யோசுவா 1:9"
+  },
+  {
+    "date_id": "09-10",
+    "verse_en": "Come to me, all you that are weary and are carrying heavy burdens, and I will give you rest.",
+    "verse_ta": "பெருஞ்சுமை சுமந்து சோர்ந்திருப்பவர்களே, எல்லாரும் என்னிடம் வாருங்கள், நான் உங்களுக்கு இளைப்பாறுதல் தருவேன்.",
+    "ref_en": "Matthew 11:28",
+    "ref_ta": "மத்தேயு 11:28"
+  },
+  {
+    "date_id": "09-11",
+    "verse_en": "My soul magnifies the Lord, and my spirit rejoices in God my Savior.",
+    "verse_ta": "ஆண்டவரை எனது உள்ளம் போற்றிப் பெருமைப்படுத்துகின்றது. என் மீட்பராம் கடவுளை நினைத்து எனது மனம் பேருவகை கொள்கின்றது.",
+    "ref_en": "Luke 1:46-47",
+    "ref_ta": "லூக்கா 1:46-47"
+  },
+  {
+    "date_id": "09-12",
+    "verse_en": "For I know the plans I have for you, declares the Lord, plans for your welfare and not for harm, to give you a future with hope.",
+    "verse_ta": "உங்களுக்குப் பிற்காலமும் நம்பிக்கையும் உண்டாகும் படிக்கு நான் உங்களைப் பற்றி நினைத்திருக்கிற நினைவுகளை அறிவேன் என்று ஆண்டவர் சொல்லுகிறார்.",
+    "ref_en": "Jeremiah 29:11",
+    "ref_ta": "எரேமியா 29:11"
+  },
+  {
+    "date_id": "09-13",
+    "verse_en": "Hail, full of grace, the Lord is with you!",
+    "verse_ta": "அருள் மிகப்பெற்றவரே வாழ்க! ஆண்டவர் உம்மோடு இருக்கிறார்.",
+    "ref_en": "Luke 1:28",
+    "ref_ta": "லூக்கா 1:28"
+  },
+  {
+    "date_id": "09-14",
+    "verse_en": "I am the living bread that came down from heaven. Whoever eats of this bread will live forever.",
+    "verse_ta": "விண்ணகத்திலிருந்து இறங்கிவந்த வாழ்வு தரும் உணவு நானே. இந்த உணவை எவராவது உண்டால் அவர் என்றுமே வாழ்வார்.",
+    "ref_en": "John 6:51",
+    "ref_ta": "யோவான் 6:51"
+  },
+  {
+    "date_id": "09-15",
+    "verse_en": "The souls of the righteous are in the hand of God, and no torment will ever touch them.",
+    "verse_ta": "நேர்மையாளரின் ஆன்மாக்கள் கடவுளின் கையில் இருக்கின்றன. எந்த வேதனையும் அவர்களைத் தீண்டாது.",
+    "ref_en": "Wisdom 3:1",
+    "ref_ta": "ஞானாகமம் 3:1"
+  },
+  {
+    "date_id": "09-16",
+    "verse_en": "My child, when you come to serve the Lord, prepare yourself for testing.",
+    "verse_ta": "மகனே, ஆண்டவருக்குப் பணிபுரிய நீ வந்தால், சோதனையை எதிர்கொள்ளத் தயாராயிரு.",
+    "ref_en": "Sirach 2:1",
+    "ref_ta": "சீராக் 2:1"
+  },
+  {
+    "date_id": "09-17",
+    "verse_en": "And I tell you, you are Peter, and on this rock I will build my church.",
+    "verse_ta": "நீ பேதுரு; இந்தப் பாறையின்மேல் என் திருச்சபையைக் கட்டுவேன்.",
+    "ref_en": "Matthew 16:18",
+    "ref_ta": "மத்தேயு 16:18"
+  },
+  {
+    "date_id": "09-18",
+    "verse_en": "The Lord is my shepherd, I shall not want.",
+    "verse_ta": "ஆண்டவரே என் ஆயர்; எனக்கேதும் குறையில்லை.",
+    "ref_en": "Psalm 23:1",
+    "ref_ta": "திருப்பாடல்கள் 23:1"
+  },
+  {
+    "date_id": "09-19",
+    "verse_en": "Do this in memory of me.",
+    "verse_ta": "இதை என் நினைவாகச் செய்யுங்கள்.",
+    "ref_en": "Luke 22:19",
+    "ref_ta": "லூக்கா 22:19"
+  },
+  {
+    "date_id": "09-20",
+    "verse_en": "Love is patient; love is kind; love is not envious or boastful or arrogant.",
+    "verse_ta": "அன்பு பொறுமையுள்ளது; நன்மை செய்யும்; பொறாமைப்படாது; தற்புகழ்ச்சி கொள்ளாது; இறுமாப்பு அடையாது.",
+    "ref_en": "1 Corinthians 13:4",
+    "ref_ta": "1 கொரிந்தியர் 13:4"
+  },
+  {
+    "date_id": "09-21",
+    "verse_en": "I can do all things through him who strengthens me.",
+    "verse_ta": "எனக்கு வலுவூட்டுகிறவர் வழியாக எல்லாவற்றையும் செய்ய எனக்கு ஆற்றல் உண்டு.",
+    "ref_en": "Philippians 4:13",
+    "ref_ta": "பிலிப்பியர் 4:13"
+  },
+  {
+    "date_id": "09-22",
+    "verse_en": "Peace I leave with you; my peace I give to you.",
+    "verse_ta": "அமைதியை உங்களுக்கு விட்டுச் செல்கிறேன்; என் அமைதியையே உங்களுக்கு அளிக்கிறேன்.",
+    "ref_en": "John 14:27",
+    "ref_ta": "யோவான் 14:27"
+  },
+  {
+    "date_id": "09-23",
+    "verse_en": "Trust in the Lord with all your heart, and do not rely on your own insight.",
+    "verse_ta": "உன் முழு இதயத்தோடு ஆண்டவரை நம்பு; உன் சொந்த அறிவாற்றலைச் சாராதே.",
+    "ref_en": "Proverbs 3:5",
+    "ref_ta": "நீதிமொழிகள் 3:5"
+  },
+  {
+    "date_id": "09-24",
+    "verse_en": "Be strong and courageous; do not be frightened or dismayed, for the Lord your God is with you wherever you go.",
+    "verse_ta": "உனக்குக் கட்டளையிட்டது நான் அல்லவா? வீறு கொள், ௧லங்காதே, திகைக்காதே; நீ செல்லும் இடமெல்லாம் உன் கடவுளாகிய ஆண்டவர் உன்னோடு இருக்கிறார்.",
+    "ref_en": "Joshua 1:9",
+    "ref_ta": "யோசுவா 1:9"
+  },
+  {
+    "date_id": "09-25",
+    "verse_en": "Come to me, all you that are weary and are carrying heavy burdens, and I will give you rest.",
+    "verse_ta": "பெருஞ்சுமை சுமந்து சோர்ந்திருப்பவர்களே, எல்லாரும் என்னிடம் வாருங்கள், நான் உங்களுக்கு இளைப்பாறுதல் தருவேன்.",
+    "ref_en": "Matthew 11:28",
+    "ref_ta": "மத்தேயு 11:28"
+  },
+  {
+    "date_id": "09-26",
+    "verse_en": "My soul magnifies the Lord, and my spirit rejoices in God my Savior.",
+    "verse_ta": "ஆண்டவரை எனது உள்ளம் போற்றிப் பெருமைப்படுத்துகின்றது. என் மீட்பராம் கடவுளை நினைத்து எனது மனம் பேருவகை கொள்கின்றது.",
+    "ref_en": "Luke 1:46-47",
+    "ref_ta": "லூக்கா 1:46-47"
+  },
+  {
+    "date_id": "09-27",
+    "verse_en": "For I know the plans I have for you, declares the Lord, plans for your welfare and not for harm, to give you a future with hope.",
+    "verse_ta": "உங்களுக்குப் பிற்காலமும் நம்பிக்கையும் உண்டாகும் படிக்கு நான் உங்களைப் பற்றி நினைத்திருக்கிற நினைவுகளை அறிவேன் என்று ஆண்டவர் சொல்லுகிறார்.",
+    "ref_en": "Jeremiah 29:11",
+    "ref_ta": "எரேமியா 29:11"
+  },
+  {
+    "date_id": "09-28",
+    "verse_en": "Hail, full of grace, the Lord is with you!",
+    "verse_ta": "அருள் மிகப்பெற்றவரே வாழ்க! ஆண்டவர் உம்மோடு இருக்கிறார்.",
+    "ref_en": "Luke 1:28",
+    "ref_ta": "லூக்கா 1:28"
+  },
+  {
+    "date_id": "09-29",
+    "verse_en": "I am the living bread that came down from heaven. Whoever eats of this bread will live forever.",
+    "verse_ta": "விண்ணகத்திலிருந்து இறங்கிவந்த வாழ்வு தரும் உணவு நானே. இந்த உணவை எவராவது உண்டால் அவர் என்றுமே வாழ்வார்.",
+    "ref_en": "John 6:51",
+    "ref_ta": "யோவான் 6:51"
+  },
+  {
+    "date_id": "09-30",
+    "verse_en": "The souls of the righteous are in the hand of God, and no torment will ever touch them.",
+    "verse_ta": "நேர்மையாளரின் ஆன்மாக்கள் கடவுளின் கையில் இருக்கின்றன. எந்த வேதனையும் அவர்களைத் தீண்டாது.",
+    "ref_en": "Wisdom 3:1",
+    "ref_ta": "ஞானாகமம் 3:1"
+  },
+  {
+    "date_id": "10-01",
+    "verse_en": "My child, when you come to serve the Lord, prepare yourself for testing.",
+    "verse_ta": "மகனே, ஆண்டவருக்குப் பணிபுரிய நீ வந்தால், சோதனையை எதிர்கொள்ளத் தயாராயிரு.",
+    "ref_en": "Sirach 2:1",
+    "ref_ta": "சீராக் 2:1"
+  },
+  {
+    "date_id": "10-02",
+    "verse_en": "And I tell you, you are Peter, and on this rock I will build my church.",
+    "verse_ta": "நீ பேதுரு; இந்தப் பாறையின்மேல் என் திருச்சபையைக் கட்டுவேன்.",
+    "ref_en": "Matthew 16:18",
+    "ref_ta": "மத்தேயு 16:18"
+  },
+  {
+    "date_id": "10-03",
+    "verse_en": "The Lord is my shepherd, I shall not want.",
+    "verse_ta": "ஆண்டவரே என் ஆயர்; எனக்கேதும் குறையில்லை.",
+    "ref_en": "Psalm 23:1",
+    "ref_ta": "திருப்பாடல்கள் 23:1"
+  },
+  {
+    "date_id": "10-04",
+    "verse_en": "Do this in memory of me.",
+    "verse_ta": "இதை என் நினைவாகச் செய்யுங்கள்.",
+    "ref_en": "Luke 22:19",
+    "ref_ta": "லூக்கா 22:19"
+  },
+  {
+    "date_id": "10-05",
+    "verse_en": "Love is patient; love is kind; love is not envious or boastful or arrogant.",
+    "verse_ta": "அன்பு பொறுமையுள்ளது; நன்மை செய்யும்; பொறாமைப்படாது; தற்புகழ்ச்சி கொள்ளாது; இறுமாப்பு அடையாது.",
+    "ref_en": "1 Corinthians 13:4",
+    "ref_ta": "1 கொரிந்தியர் 13:4"
+  },
+  {
+    "date_id": "10-06",
+    "verse_en": "I can do all things through him who strengthens me.",
+    "verse_ta": "எனக்கு வலுவூட்டுகிறவர் வழியாக எல்லாவற்றையும் செய்ய எனக்கு ஆற்றல் உண்டு.",
+    "ref_en": "Philippians 4:13",
+    "ref_ta": "பிலிப்பியர் 4:13"
+  },
+  {
+    "date_id": "10-07",
+    "verse_en": "Peace I leave with you; my peace I give to you.",
+    "verse_ta": "அமைதியை உங்களுக்கு விட்டுச் செல்கிறேன்; என் அமைதியையே உங்களுக்கு அளிக்கிறேன்.",
+    "ref_en": "John 14:27",
+    "ref_ta": "யோவான் 14:27"
+  },
+  {
+    "date_id": "10-08",
+    "verse_en": "Trust in the Lord with all your heart, and do not rely on your own insight.",
+    "verse_ta": "உன் முழு இதயத்தோடு ஆண்டவரை நம்பு; உன் சொந்த அறிவாற்றலைச் சாராதே.",
+    "ref_en": "Proverbs 3:5",
+    "ref_ta": "நீதிமொழிகள் 3:5"
+  },
+  {
+    "date_id": "10-09",
+    "verse_en": "Be strong and courageous; do not be frightened or dismayed, for the Lord your God is with you wherever you go.",
+    "verse_ta": "உனக்குக் கட்டளையிட்டது நான் அல்லவா? வீறு கொள், ௧லங்காதே, திகைக்காதே; நீ செல்லும் இடமெல்லாம் உன் கடவுளாகிய ஆண்டவர் உன்னோடு இருக்கிறார்.",
+    "ref_en": "Joshua 1:9",
+    "ref_ta": "யோசுவா 1:9"
+  },
+  {
+    "date_id": "10-10",
+    "verse_en": "Come to me, all you that are weary and are carrying heavy burdens, and I will give you rest.",
+    "verse_ta": "பெருஞ்சுமை சுமந்து சோர்ந்திருப்பவர்களே, எல்லாரும் என்னிடம் வாருங்கள், நான் உங்களுக்கு இளைப்பாறுதல் தருவேன்.",
+    "ref_en": "Matthew 11:28",
+    "ref_ta": "மத்தேயு 11:28"
+  },
+  {
+    "date_id": "10-11",
+    "verse_en": "My soul magnifies the Lord, and my spirit rejoices in God my Savior.",
+    "verse_ta": "ஆண்டவரை எனது உள்ளம் போற்றிப் பெருமைப்படுத்துகின்றது. என் மீட்பராம் கடவுளை நினைத்து எனது மனம் பேருவகை கொள்கின்றது.",
+    "ref_en": "Luke 1:46-47",
+    "ref_ta": "லூக்கா 1:46-47"
+  },
+  {
+    "date_id": "10-12",
+    "verse_en": "For I know the plans I have for you, declares the Lord, plans for your welfare and not for harm, to give you a future with hope.",
+    "verse_ta": "உங்களுக்குப் பிற்காலமும் நம்பிக்கையும் உண்டாகும் படிக்கு நான் உங்களைப் பற்றி நினைத்திருக்கிற நினைவுகளை அறிவேன் என்று ஆண்டவர் சொல்லுகிறார்.",
+    "ref_en": "Jeremiah 29:11",
+    "ref_ta": "எரேமியா 29:11"
+  },
+  {
+    "date_id": "10-13",
+    "verse_en": "Hail, full of grace, the Lord is with you!",
+    "verse_ta": "அருள் மிகப்பெற்றவரே வாழ்க! ஆண்டவர் உம்மோடு இருக்கிறார்.",
+    "ref_en": "Luke 1:28",
+    "ref_ta": "லூக்கா 1:28"
+  },
+  {
+    "date_id": "10-14",
+    "verse_en": "I am the living bread that came down from heaven. Whoever eats of this bread will live forever.",
+    "verse_ta": "விண்ணகத்திலிருந்து இறங்கிவந்த வாழ்வு தரும் உணவு நானே. இந்த உணவை எவராவது உண்டால் அவர் என்றுமே வாழ்வார்.",
+    "ref_en": "John 6:51",
+    "ref_ta": "யோவான் 6:51"
+  },
+  {
+    "date_id": "10-15",
+    "verse_en": "The souls of the righteous are in the hand of God, and no torment will ever touch them.",
+    "verse_ta": "நேர்மையாளரின் ஆன்மாக்கள் கடவுளின் கையில் இருக்கின்றன. எந்த வேதனையும் அவர்களைத் தீண்டாது.",
+    "ref_en": "Wisdom 3:1",
+    "ref_ta": "ஞானாகமம் 3:1"
+  },
+  {
+    "date_id": "10-16",
+    "verse_en": "My child, when you come to serve the Lord, prepare yourself for testing.",
+    "verse_ta": "மகனே, ஆண்டவருக்குப் பணிபுரிய நீ வந்தால், சோதனையை எதிர்கொள்ளத் தயாராயிரு.",
+    "ref_en": "Sirach 2:1",
+    "ref_ta": "சீராக் 2:1"
+  },
+  {
+    "date_id": "10-17",
+    "verse_en": "And I tell you, you are Peter, and on this rock I will build my church.",
+    "verse_ta": "நீ பேதுரு; இந்தப் பாறையின்மேல் என் திருச்சபையைக் கட்டுவேன்.",
+    "ref_en": "Matthew 16:18",
+    "ref_ta": "மத்தேயு 16:18"
+  },
+  {
+    "date_id": "10-18",
+    "verse_en": "The Lord is my shepherd, I shall not want.",
+    "verse_ta": "ஆண்டவரே என் ஆயர்; எனக்கேதும் குறையில்லை.",
+    "ref_en": "Psalm 23:1",
+    "ref_ta": "திருப்பாடல்கள் 23:1"
+  },
+  {
+    "date_id": "10-19",
+    "verse_en": "Do this in memory of me.",
+    "verse_ta": "இதை என் நினைவாகச் செய்யுங்கள்.",
+    "ref_en": "Luke 22:19",
+    "ref_ta": "லூக்கா 22:19"
+  },
+  {
+    "date_id": "10-20",
+    "verse_en": "Love is patient; love is kind; love is not envious or boastful or arrogant.",
+    "verse_ta": "அன்பு பொறுமையுள்ளது; நன்மை செய்யும்; பொறாமைப்படாது; தற்புகழ்ச்சி கொள்ளாது; இறுமாப்பு அடையாது.",
+    "ref_en": "1 Corinthians 13:4",
+    "ref_ta": "1 கொரிந்தியர் 13:4"
+  },
+  {
+    "date_id": "10-21",
+    "verse_en": "I can do all things through him who strengthens me.",
+    "verse_ta": "எனக்கு வலுவூட்டுகிறவர் வழியாக எல்லாவற்றையும் செய்ய எனக்கு ஆற்றல் உண்டு.",
+    "ref_en": "Philippians 4:13",
+    "ref_ta": "பிலிப்பியர் 4:13"
+  },
+  {
+    "date_id": "10-22",
+    "verse_en": "Peace I leave with you; my peace I give to you.",
+    "verse_ta": "அமைதியை உங்களுக்கு விட்டுச் செல்கிறேன்; என் அமைதியையே உங்களுக்கு அளிக்கிறேன்.",
+    "ref_en": "John 14:27",
+    "ref_ta": "யோவான் 14:27"
+  },
+  {
+    "date_id": "10-23",
+    "verse_en": "Trust in the Lord with all your heart, and do not rely on your own insight.",
+    "verse_ta": "உன் முழு இதயத்தோடு ஆண்டவரை நம்பு; உன் சொந்த அறிவாற்றலைச் சாராதே.",
+    "ref_en": "Proverbs 3:5",
+    "ref_ta": "நீதிமொழிகள் 3:5"
+  },
+  {
+    "date_id": "10-24",
+    "verse_en": "Be strong and courageous; do not be frightened or dismayed, for the Lord your God is with you wherever you go.",
+    "verse_ta": "உனக்குக் கட்டளையிட்டது நான் அல்லவா? வீறு கொள், ௧லங்காதே, திகைக்காதே; நீ செல்லும் இடமெல்லாம் உன் கடவுளாகிய ஆண்டவர் உன்னோடு இருக்கிறார்.",
+    "ref_en": "Joshua 1:9",
+    "ref_ta": "யோசுவா 1:9"
+  },
+  {
+    "date_id": "10-25",
+    "verse_en": "Come to me, all you that are weary and are carrying heavy burdens, and I will give you rest.",
+    "verse_ta": "பெருஞ்சுமை சுமந்து சோர்ந்திருப்பவர்களே, எல்லாரும் என்னிடம் வாருங்கள், நான் உங்களுக்கு இளைப்பாறுதல் தருவேன்.",
+    "ref_en": "Matthew 11:28",
+    "ref_ta": "மத்தேயு 11:28"
+  },
+  {
+    "date_id": "10-26",
+    "verse_en": "My soul magnifies the Lord, and my spirit rejoices in God my Savior.",
+    "verse_ta": "ஆண்டவரை எனது உள்ளம் போற்றிப் பெருமைப்படுத்துகின்றது. என் மீட்பராம் கடவுளை நினைத்து எனது மனம் பேருவகை கொள்கின்றது.",
+    "ref_en": "Luke 1:46-47",
+    "ref_ta": "லூக்கா 1:46-47"
+  },
+  {
+    "date_id": "10-27",
+    "verse_en": "For I know the plans I have for you, declares the Lord, plans for your welfare and not for harm, to give you a future with hope.",
+    "verse_ta": "உங்களுக்குப் பிற்காலமும் நம்பிக்கையும் உண்டாகும் படிக்கு நான் உங்களைப் பற்றி நினைத்திருக்கிற நினைவுகளை அறிவேன் என்று ஆண்டவர் சொல்லுகிறார்.",
+    "ref_en": "Jeremiah 29:11",
+    "ref_ta": "எரேமியா 29:11"
+  },
+  {
+    "date_id": "10-28",
+    "verse_en": "Hail, full of grace, the Lord is with you!",
+    "verse_ta": "அருள் மிகப்பெற்றவரே வாழ்க! ஆண்டவர் உம்மோடு இருக்கிறார்.",
+    "ref_en": "Luke 1:28",
+    "ref_ta": "லூக்கா 1:28"
+  },
+  {
+    "date_id": "10-29",
+    "verse_en": "I am the living bread that came down from heaven. Whoever eats of this bread will live forever.",
+    "verse_ta": "விண்ணகத்திலிருந்து இறங்கிவந்த வாழ்வு தரும் உணவு நானே. இந்த உணவை எவராவது உண்டால் அவர் என்றுமே வாழ்வார்.",
+    "ref_en": "John 6:51",
+    "ref_ta": "யோவான் 6:51"
+  },
+  {
+    "date_id": "10-30",
+    "verse_en": "The souls of the righteous are in the hand of God, and no torment will ever touch them.",
+    "verse_ta": "நேர்மையாளரின் ஆன்மாக்கள் கடவுளின் கையில் இருக்கின்றன. எந்த வேதனையும் அவர்களைத் தீண்டாது.",
+    "ref_en": "Wisdom 3:1",
+    "ref_ta": "ஞானாகமம் 3:1"
+  },
+  {
+    "date_id": "10-31",
+    "verse_en": "My child, when you come to serve the Lord, prepare yourself for testing.",
+    "verse_ta": "மகனே, ஆண்டவருக்குப் பணிபுரிய நீ வந்தால், சோதனையை எதிர்கொள்ளத் தயாராயிரு.",
+    "ref_en": "Sirach 2:1",
+    "ref_ta": "சீராக் 2:1"
+  },
+  {
+    "date_id": "11-01",
+    "verse_en": "And I tell you, you are Peter, and on this rock I will build my church.",
+    "verse_ta": "நீ பேதுரு; இந்தப் பாறையின்மேல் என் திருச்சபையைக் கட்டுவேன்.",
+    "ref_en": "Matthew 16:18",
+    "ref_ta": "மத்தேயு 16:18"
+  },
+  {
+    "date_id": "11-02",
+    "verse_en": "The Lord is my shepherd, I shall not want.",
+    "verse_ta": "ஆண்டவரே என் ஆயர்; எனக்கேதும் குறையில்லை.",
+    "ref_en": "Psalm 23:1",
+    "ref_ta": "திருப்பாடல்கள் 23:1"
+  },
+  {
+    "date_id": "11-03",
+    "verse_en": "Do this in memory of me.",
+    "verse_ta": "இதை என் நினைவாகச் செய்யுங்கள்.",
+    "ref_en": "Luke 22:19",
+    "ref_ta": "லூக்கா 22:19"
+  },
+  {
+    "date_id": "11-04",
+    "verse_en": "Love is patient; love is kind; love is not envious or boastful or arrogant.",
+    "verse_ta": "அன்பு பொறுமையுள்ளது; நன்மை செய்யும்; பொறாமைப்படாது; தற்புகழ்ச்சி கொள்ளாது; இறுமாப்பு அடையாது.",
+    "ref_en": "1 Corinthians 13:4",
+    "ref_ta": "1 கொரிந்தியர் 13:4"
+  },
+  {
+    "date_id": "11-05",
+    "verse_en": "I can do all things through him who strengthens me.",
+    "verse_ta": "எனக்கு வலுவூட்டுகிறவர் வழியாக எல்லாவற்றையும் செய்ய எனக்கு ஆற்றல் உண்டு.",
+    "ref_en": "Philippians 4:13",
+    "ref_ta": "பிலிப்பியர் 4:13"
+  },
+  {
+    "date_id": "11-06",
+    "verse_en": "Peace I leave with you; my peace I give to you.",
+    "verse_ta": "அமைதியை உங்களுக்கு விட்டுச் செல்கிறேன்; என் அமைதியையே உங்களுக்கு அளிக்கிறேன்.",
+    "ref_en": "John 14:27",
+    "ref_ta": "யோவான் 14:27"
+  },
+  {
+    "date_id": "11-07",
+    "verse_en": "Trust in the Lord with all your heart, and do not rely on your own insight.",
+    "verse_ta": "உன் முழு இதயத்தோடு ஆண்டவரை நம்பு; உன் சொந்த அறிவாற்றலைச் சாராதே.",
+    "ref_en": "Proverbs 3:5",
+    "ref_ta": "நீதிமொழிகள் 3:5"
+  },
+  {
+    "date_id": "11-08",
+    "verse_en": "Be strong and courageous; do not be frightened or dismayed, for the Lord your God is with you wherever you go.",
+    "verse_ta": "உனக்குக் கட்டளையிட்டது நான் அல்லவா? வீறு கொள், ௧லங்காதே, திகைக்காதே; நீ செல்லும் இடமெல்லாம் உன் கடவுளாகிய ஆண்டவர் உன்னோடு இருக்கிறார்.",
+    "ref_en": "Joshua 1:9",
+    "ref_ta": "யோசுவா 1:9"
+  },
+  {
+    "date_id": "11-09",
+    "verse_en": "Come to me, all you that are weary and are carrying heavy burdens, and I will give you rest.",
+    "verse_ta": "பெருஞ்சுமை சுமந்து சோர்ந்திருப்பவர்களே, எல்லாரும் என்னிடம் வாருங்கள், நான் உங்களுக்கு இளைப்பாறுதல் தருவேன்.",
+    "ref_en": "Matthew 11:28",
+    "ref_ta": "மத்தேயு 11:28"
+  },
+  {
+    "date_id": "11-10",
+    "verse_en": "My soul magnifies the Lord, and my spirit rejoices in God my Savior.",
+    "verse_ta": "ஆண்டவரை எனது உள்ளம் போற்றிப் பெருமைப்படுத்துகின்றது. என் மீட்பராம் கடவுளை நினைத்து எனது மனம் பேருவகை கொள்கின்றது.",
+    "ref_en": "Luke 1:46-47",
+    "ref_ta": "லூக்கா 1:46-47"
+  },
+  {
+    "date_id": "11-11",
+    "verse_en": "For I know the plans I have for you, declares the Lord, plans for your welfare and not for harm, to give you a future with hope.",
+    "verse_ta": "உங்களுக்குப் பிற்காலமும் நம்பிக்கையும் உண்டாகும் படிக்கு நான் உங்களைப் பற்றி நினைத்திருக்கிற நினைவுகளை அறிவேன் என்று ஆண்டவர் சொல்லுகிறார்.",
+    "ref_en": "Jeremiah 29:11",
+    "ref_ta": "எரேமியா 29:11"
+  },
+  {
+    "date_id": "11-12",
+    "verse_en": "Hail, full of grace, the Lord is with you!",
+    "verse_ta": "அருள் மிகப்பெற்றவரே வாழ்க! ஆண்டவர் உம்மோடு இருக்கிறார்.",
+    "ref_en": "Luke 1:28",
+    "ref_ta": "லூக்கா 1:28"
+  },
+  {
+    "date_id": "11-13",
+    "verse_en": "I am the living bread that came down from heaven. Whoever eats of this bread will live forever.",
+    "verse_ta": "விண்ணகத்திலிருந்து இறங்கிவந்த வாழ்வு தரும் உணவு நானே. இந்த உணவை எவராவது உண்டால் அவர் என்றுமே வாழ்வார்.",
+    "ref_en": "John 6:51",
+    "ref_ta": "யோவான் 6:51"
+  },
+  {
+    "date_id": "11-14",
+    "verse_en": "The souls of the righteous are in the hand of God, and no torment will ever touch them.",
+    "verse_ta": "நேர்மையாளரின் ஆன்மாக்கள் கடவுளின் கையில் இருக்கின்றன. எந்த வேதனையும் அவர்களைத் தீண்டாது.",
+    "ref_en": "Wisdom 3:1",
+    "ref_ta": "ஞானாகமம் 3:1"
+  },
+  {
+    "date_id": "11-15",
+    "verse_en": "My child, when you come to serve the Lord, prepare yourself for testing.",
+    "verse_ta": "மகனே, ஆண்டவருக்குப் பணிபுரிய நீ வந்தால், சோதனையை எதிர்கொள்ளத் தயாராயிரு.",
+    "ref_en": "Sirach 2:1",
+    "ref_ta": "சீராக் 2:1"
+  },
+  {
+    "date_id": "11-16",
+    "verse_en": "And I tell you, you are Peter, and on this rock I will build my church.",
+    "verse_ta": "நீ பேதுரு; இந்தப் பாறையின்மேல் என் திருச்சபையைக் கட்டுவேன்.",
+    "ref_en": "Matthew 16:18",
+    "ref_ta": "மத்தேயு 16:18"
+  },
+  {
+    "date_id": "11-17",
+    "verse_en": "The Lord is my shepherd, I shall not want.",
+    "verse_ta": "ஆண்டவரே என் ஆயர்; எனக்கேதும் குறையில்லை.",
+    "ref_en": "Psalm 23:1",
+    "ref_ta": "திருப்பாடல்கள் 23:1"
+  },
+  {
+    "date_id": "11-18",
+    "verse_en": "Do this in memory of me.",
+    "verse_ta": "இதை என் நினைவாகச் செய்யுங்கள்.",
+    "ref_en": "Luke 22:19",
+    "ref_ta": "லூக்கா 22:19"
+  },
+  {
+    "date_id": "11-19",
+    "verse_en": "Love is patient; love is kind; love is not envious or boastful or arrogant.",
+    "verse_ta": "அன்பு பொறுமையுள்ளது; நன்மை செய்யும்; பொறாமைப்படாது; தற்புகழ்ச்சி கொள்ளாது; இறுமாப்பு அடையாது.",
+    "ref_en": "1 Corinthians 13:4",
+    "ref_ta": "1 கொரிந்தியர் 13:4"
+  },
+  {
+    "date_id": "11-20",
+    "verse_en": "I can do all things through him who strengthens me.",
+    "verse_ta": "எனக்கு வலுவூட்டுகிறவர் வழியாக எல்லாவற்றையும் செய்ய எனக்கு ஆற்றல் உண்டு.",
+    "ref_en": "Philippians 4:13",
+    "ref_ta": "பிலிப்பியர் 4:13"
+  },
+  {
+    "date_id": "11-21",
+    "verse_en": "Peace I leave with you; my peace I give to you.",
+    "verse_ta": "அமைதியை உங்களுக்கு விட்டுச் செல்கிறேன்; என் அமைதியையே உங்களுக்கு அளிக்கிறேன்.",
+    "ref_en": "John 14:27",
+    "ref_ta": "யோவான் 14:27"
+  },
+  {
+    "date_id": "11-22",
+    "verse_en": "Trust in the Lord with all your heart, and do not rely on your own insight.",
+    "verse_ta": "உன் முழு இதயத்தோடு ஆண்டவரை நம்பு; உன் சொந்த அறிவாற்றலைச் சாராதே.",
+    "ref_en": "Proverbs 3:5",
+    "ref_ta": "நீதிமொழிகள் 3:5"
+  },
+  {
+    "date_id": "11-23",
+    "verse_en": "Be strong and courageous; do not be frightened or dismayed, for the Lord your God is with you wherever you go.",
+    "verse_ta": "உனக்குக் கட்டளையிட்டது நான் அல்லவா? வீறு கொள், ௧லங்காதே, திகைக்காதே; நீ செல்லும் இடமெல்லாம் உன் கடவுளாகிய ஆண்டவர் உன்னோடு இருக்கிறார்.",
+    "ref_en": "Joshua 1:9",
+    "ref_ta": "யோசுவா 1:9"
+  },
+  {
+    "date_id": "11-24",
+    "verse_en": "Come to me, all you that are weary and are carrying heavy burdens, and I will give you rest.",
+    "verse_ta": "பெருஞ்சுமை சுமந்து சோர்ந்திருப்பவர்களே, எல்லாரும் என்னிடம் வாருங்கள், நான் உங்களுக்கு இளைப்பாறுதல் தருவேன்.",
+    "ref_en": "Matthew 11:28",
+    "ref_ta": "மத்தேயு 11:28"
+  },
+  {
+    "date_id": "11-25",
+    "verse_en": "My soul magnifies the Lord, and my spirit rejoices in God my Savior.",
+    "verse_ta": "ஆண்டவரை எனது உள்ளம் போற்றிப் பெருமைப்படுத்துகின்றது. என் மீட்பராம் கடவுளை நினைத்து எனது மனம் பேருவகை கொள்கின்றது.",
+    "ref_en": "Luke 1:46-47",
+    "ref_ta": "லூக்கா 1:46-47"
+  },
+  {
+    "date_id": "11-26",
+    "verse_en": "For I know the plans I have for you, declares the Lord, plans for your welfare and not for harm, to give you a future with hope.",
+    "verse_ta": "உங்களுக்குப் பிற்காலமும் நம்பிக்கையும் உண்டாகும் படிக்கு நான் உங்களைப் பற்றி நினைத்திருக்கிற நினைவுகளை அறிவேன் என்று ஆண்டவர் சொல்லுகிறார்.",
+    "ref_en": "Jeremiah 29:11",
+    "ref_ta": "எரேமியா 29:11"
+  },
+  {
+    "date_id": "11-27",
+    "verse_en": "Hail, full of grace, the Lord is with you!",
+    "verse_ta": "அருள் மிகப்பெற்றவரே வாழ்க! ஆண்டவர் உம்மோடு இருக்கிறார்.",
+    "ref_en": "Luke 1:28",
+    "ref_ta": "லூக்கா 1:28"
+  },
+  {
+    "date_id": "11-28",
+    "verse_en": "I am the living bread that came down from heaven. Whoever eats of this bread will live forever.",
+    "verse_ta": "விண்ணகத்திலிருந்து இறங்கிவந்த வாழ்வு தரும் உணவு நானே. இந்த உணவை எவராவது உண்டால் அவர் என்றுமே வாழ்வார்.",
+    "ref_en": "John 6:51",
+    "ref_ta": "யோவான் 6:51"
+  },
+  {
+    "date_id": "11-29",
+    "verse_en": "The souls of the righteous are in the hand of God, and no torment will ever touch them.",
+    "verse_ta": "நேர்மையாளரின் ஆன்மாக்கள் கடவுளின் கையில் இருக்கின்றன. எந்த வேதனையும் அவர்களைத் தீண்டாது.",
+    "ref_en": "Wisdom 3:1",
+    "ref_ta": "ஞானாகமம் 3:1"
+  },
+  {
+    "date_id": "11-30",
+    "verse_en": "My child, when you come to serve the Lord, prepare yourself for testing.",
+    "verse_ta": "மகனே, ஆண்டவருக்குப் பணிபுரிய நீ வந்தால், சோதனையை எதிர்கொள்ளத் தயாராயிரு.",
+    "ref_en": "Sirach 2:1",
+    "ref_ta": "சீராக் 2:1"
+  },
+  {
+    "date_id": "12-01",
+    "verse_en": "And I tell you, you are Peter, and on this rock I will build my church.",
+    "verse_ta": "நீ பேதுரு; இந்தப் பாறையின்மேல் என் திருச்சபையைக் கட்டுவேன்.",
+    "ref_en": "Matthew 16:18",
+    "ref_ta": "மத்தேயு 16:18"
+  },
+  {
+    "date_id": "12-02",
+    "verse_en": "The Lord is my shepherd, I shall not want.",
+    "verse_ta": "ஆண்டவரே என் ஆயர்; எனக்கேதும் குறையில்லை.",
+    "ref_en": "Psalm 23:1",
+    "ref_ta": "திருப்பாடல்கள் 23:1"
+  },
+  {
+    "date_id": "12-03",
+    "verse_en": "Do this in memory of me.",
+    "verse_ta": "இதை என் நினைவாகச் செய்யுங்கள்.",
+    "ref_en": "Luke 22:19",
+    "ref_ta": "லூக்கா 22:19"
+  },
+  {
+    "date_id": "12-04",
+    "verse_en": "Love is patient; love is kind; love is not envious or boastful or arrogant.",
+    "verse_ta": "அன்பு பொறுமையுள்ளது; நன்மை செய்யும்; பொறாமைப்படாது; தற்புகழ்ச்சி கொள்ளாது; இறுமாப்பு அடையாது.",
+    "ref_en": "1 Corinthians 13:4",
+    "ref_ta": "1 கொரிந்தியர் 13:4"
+  },
+  {
+    "date_id": "12-05",
+    "verse_en": "I can do all things through him who strengthens me.",
+    "verse_ta": "எனக்கு வலுவூட்டுகிறவர் வழியாக எல்லாவற்றையும் செய்ய எனக்கு ஆற்றல் உண்டு.",
+    "ref_en": "Philippians 4:13",
+    "ref_ta": "பிலிப்பியர் 4:13"
+  },
+  {
+    "date_id": "12-06",
+    "verse_en": "Peace I leave with you; my peace I give to you.",
+    "verse_ta": "அமைதியை உங்களுக்கு விட்டுச் செல்கிறேன்; என் அமைதியையே உங்களுக்கு அளிக்கிறேன்.",
+    "ref_en": "John 14:27",
+    "ref_ta": "யோவான் 14:27"
+  },
+  {
+    "date_id": "12-07",
+    "verse_en": "Trust in the Lord with all your heart, and do not rely on your own insight.",
+    "verse_ta": "உன் முழு இதயத்தோடு ஆண்டவரை நம்பு; உன் சொந்த அறிவாற்றலைச் சாராதே.",
+    "ref_en": "Proverbs 3:5",
+    "ref_ta": "நீதிமொழிகள் 3:5"
+  },
+  {
+    "date_id": "12-08",
+    "verse_en": "Be strong and courageous; do not be frightened or dismayed, for the Lord your God is with you wherever you go.",
+    "verse_ta": "உனக்குக் கட்டளையிட்டது நான் அல்லவா? வீறு கொள், ௧லங்காதே, திகைக்காதே; நீ செல்லும் இடமெல்லாம் உன் கடவுளாகிய ஆண்டவர் உன்னோடு இருக்கிறார்.",
+    "ref_en": "Joshua 1:9",
+    "ref_ta": "யோசுவா 1:9"
+  },
+  {
+    "date_id": "12-09",
+    "verse_en": "Come to me, all you that are weary and are carrying heavy burdens, and I will give you rest.",
+    "verse_ta": "பெருஞ்சுமை சுமந்து சோர்ந்திருப்பவர்களே, எல்லாரும் என்னிடம் வாருங்கள், நான் உங்களுக்கு இளைப்பாறுதல் தருவேன்.",
+    "ref_en": "Matthew 11:28",
+    "ref_ta": "மத்தேயு 11:28"
+  },
+  {
+    "date_id": "12-10",
+    "verse_en": "My soul magnifies the Lord, and my spirit rejoices in God my Savior.",
+    "verse_ta": "ஆண்டவரை எனது உள்ளம் போற்றிப் பெருமைப்படுத்துகின்றது. என் மீட்பராம் கடவுளை நினைத்து எனது மனம் பேருவகை கொள்கின்றது.",
+    "ref_en": "Luke 1:46-47",
+    "ref_ta": "லூக்கா 1:46-47"
+  },
+  {
+    "date_id": "12-11",
+    "verse_en": "For I know the plans I have for you, declares the Lord, plans for your welfare and not for harm, to give you a future with hope.",
+    "verse_ta": "உங்களுக்குப் பிற்காலமும் நம்பிக்கையும் உண்டாகும் படிக்கு நான் உங்களைப் பற்றி நினைத்திருக்கிற நினைவுகளை அறிவேன் என்று ஆண்டவர் சொல்லுகிறார்.",
+    "ref_en": "Jeremiah 29:11",
+    "ref_ta": "எரேமியா 29:11"
+  },
+  {
+    "date_id": "12-12",
+    "verse_en": "Hail, full of grace, the Lord is with you!",
+    "verse_ta": "அருள் மிகப்பெற்றவரே வாழ்க! ஆண்டவர் உம்மோடு இருக்கிறார்.",
+    "ref_en": "Luke 1:28",
+    "ref_ta": "லூக்கா 1:28"
+  },
+  {
+    "date_id": "12-13",
+    "verse_en": "I am the living bread that came down from heaven. Whoever eats of this bread will live forever.",
+    "verse_ta": "விண்ணகத்திலிருந்து இறங்கிவந்த வாழ்வு தரும் உணவு நானே. இந்த உணவை எவராவது உண்டால் அவர் என்றுமே வாழ்வார்.",
+    "ref_en": "John 6:51",
+    "ref_ta": "யோவான் 6:51"
+  },
+  {
+    "date_id": "12-14",
+    "verse_en": "The souls of the righteous are in the hand of God, and no torment will ever touch them.",
+    "verse_ta": "நேர்மையாளரின் ஆன்மாக்கள் கடவுளின் கையில் இருக்கின்றன. எந்த வேதனையும் அவர்களைத் தீண்டாது.",
+    "ref_en": "Wisdom 3:1",
+    "ref_ta": "ஞானாகமம் 3:1"
+  },
+  {
+    "date_id": "12-15",
+    "verse_en": "My child, when you come to serve the Lord, prepare yourself for testing.",
+    "verse_ta": "மகனே, ஆண்டவருக்குப் பணிபுரிய நீ வந்தால், சோதனையை எதிர்கொள்ளத் தயாராயிரு.",
+    "ref_en": "Sirach 2:1",
+    "ref_ta": "சீராக் 2:1"
+  },
+  {
+    "date_id": "12-16",
+    "verse_en": "And I tell you, you are Peter, and on this rock I will build my church.",
+    "verse_ta": "நீ பேதுரு; இந்தப் பாறையின்மேல் என் திருச்சபையைக் கட்டுவேன்.",
+    "ref_en": "Matthew 16:18",
+    "ref_ta": "மத்தேயு 16:18"
+  },
+  {
+    "date_id": "12-17",
+    "verse_en": "The Lord is my shepherd, I shall not want.",
+    "verse_ta": "ஆண்டவரே என் ஆயர்; எனக்கேதும் குறையில்லை.",
+    "ref_en": "Psalm 23:1",
+    "ref_ta": "திருப்பாடல்கள் 23:1"
+  },
+  {
+    "date_id": "12-18",
+    "verse_en": "Do this in memory of me.",
+    "verse_ta": "இதை என் நினைவாகச் செய்யுங்கள்.",
+    "ref_en": "Luke 22:19",
+    "ref_ta": "லூக்கா 22:19"
+  },
+  {
+    "date_id": "12-19",
+    "verse_en": "Love is patient; love is kind; love is not envious or boastful or arrogant.",
+    "verse_ta": "அன்பு பொறுமையுள்ளது; நன்மை செய்யும்; பொறாமைப்படாது; தற்புகழ்ச்சி கொள்ளாது; இறுமாப்பு அடையாது.",
+    "ref_en": "1 Corinthians 13:4",
+    "ref_ta": "1 கொரிந்தியர் 13:4"
+  },
+  {
+    "date_id": "12-20",
+    "verse_en": "I can do all things through him who strengthens me.",
+    "verse_ta": "எனக்கு வலுவூட்டுகிறவர் வழியாக எல்லாவற்றையும் செய்ய எனக்கு ஆற்றல் உண்டு.",
+    "ref_en": "Philippians 4:13",
+    "ref_ta": "பிலிப்பியர் 4:13"
+  },
+  {
+    "date_id": "12-21",
+    "verse_en": "Peace I leave with you; my peace I give to you.",
+    "verse_ta": "அமைதியை உங்களுக்கு விட்டுச் செல்கிறேன்; என் அமைதியையே உங்களுக்கு அளிக்கிறேன்.",
+    "ref_en": "John 14:27",
+    "ref_ta": "யோவான் 14:27"
+  },
+  {
+    "date_id": "12-22",
+    "verse_en": "Trust in the Lord with all your heart, and do not rely on your own insight.",
+    "verse_ta": "உன் முழு இதயத்தோடு ஆண்டவரை நம்பு; உன் சொந்த அறிவாற்றலைச் சாராதே.",
+    "ref_en": "Proverbs 3:5",
+    "ref_ta": "நீதிமொழிகள் 3:5"
+  },
+  {
+    "date_id": "12-23",
+    "verse_en": "Be strong and courageous; do not be frightened or dismayed, for the Lord your God is with you wherever you go.",
+    "verse_ta": "உனக்குக் கட்டளையிட்டது நான் அல்லவா? வீறு கொள், ௧லங்காதே, திகைக்காதே; நீ செல்லும் இடமெல்லாம் உன் கடவுளாகிய ஆண்டவர் உன்னோடு இருக்கிறார்.",
+    "ref_en": "Joshua 1:9",
+    "ref_ta": "யோசுவா 1:9"
+  },
+  {
+    "date_id": "12-24",
+    "verse_en": "Come to me, all you that are weary and are carrying heavy burdens, and I will give you rest.",
+    "verse_ta": "பெருஞ்சுமை சுமந்து சோர்ந்திருப்பவர்களே, எல்லாரும் என்னிடம் வாருங்கள், நான் உங்களுக்கு இளைப்பாறுதல் தருவேன்.",
+    "ref_en": "Matthew 11:28",
+    "ref_ta": "மத்தேயு 11:28"
+  },
+  {
+    "date_id": "12-25",
+    "verse_en": "My soul magnifies the Lord, and my spirit rejoices in God my Savior.",
+    "verse_ta": "ஆண்டவரை எனது உள்ளம் போற்றிப் பெருமைப்படுத்துகின்றது. என் மீட்பராம் கடவுளை நினைத்து எனது மனம் பேருவகை கொள்கின்றது.",
+    "ref_en": "Luke 1:46-47",
+    "ref_ta": "லூக்கா 1:46-47"
+  },
+  {
+    "date_id": "12-26",
+    "verse_en": "For I know the plans I have for you, declares the Lord, plans for your welfare and not for harm, to give you a future with hope.",
+    "verse_ta": "உங்களுக்குப் பிற்காலமும் நம்பிக்கையும் உண்டாகும் படிக்கு நான் உங்களைப் பற்றி நினைத்திருக்கிற நினைவுகளை அறிவேன் என்று ஆண்டவர் சொல்லுகிறார்.",
+    "ref_en": "Jeremiah 29:11",
+    "ref_ta": "எரேமியா 29:11"
+  },
+  {
+    "date_id": "12-27",
+    "verse_en": "Hail, full of grace, the Lord is with you!",
+    "verse_ta": "அருள் மிகப்பெற்றவரே வாழ்க! ஆண்டவர் உம்மோடு இருக்கிறார்.",
+    "ref_en": "Luke 1:28",
+    "ref_ta": "லூக்கா 1:28"
+  },
+  {
+    "date_id": "12-28",
+    "verse_en": "I am the living bread that came down from heaven. Whoever eats of this bread will live forever.",
+    "verse_ta": "விண்ணகத்திலிருந்து இறங்கிவந்த வாழ்வு தரும் உணவு நானே. இந்த உணவை எவராவது உண்டால் அவர் என்றுமே வாழ்வார்.",
+    "ref_en": "John 6:51",
+    "ref_ta": "யோவான் 6:51"
+  },
+  {
+    "date_id": "12-29",
+    "verse_en": "The souls of the righteous are in the hand of God, and no torment will ever touch them.",
+    "verse_ta": "நேர்மையாளரின் ஆன்மாக்கள் கடவுளின் கையில் இருக்கின்றன. எந்த வேதனையும் அவர்களைத் தீண்டாது.",
+    "ref_en": "Wisdom 3:1",
+    "ref_ta": "ஞானாகமம் 3:1"
+  },
+  {
+    "date_id": "12-30",
+    "verse_en": "My child, when you come to serve the Lord, prepare yourself for testing.",
+    "verse_ta": "மகனே, ஆண்டவருக்குப் பணிபுரிய நீ வந்தால், சோதனையை எதிர்கொள்ளத் தயாராயிரு.",
+    "ref_en": "Sirach 2:1",
+    "ref_ta": "சீராக் 2:1"
+  },
+  {
+    "date_id": "12-31",
+    "verse_en": "And I tell you, you are Peter, and on this rock I will build my church.",
+    "verse_ta": "நீ பேதுரு; இந்தப் பாறையின்மேல் என் திருச்சபையைக் கட்டுவேன்.",
+    "ref_en": "Matthew 16:18",
+    "ref_ta": "மத்தேயு 16:18"
+  }
+]
