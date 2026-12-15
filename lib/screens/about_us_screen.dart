@@ -1,10 +1,54 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 class AboutUsScreen extends StatelessWidget {
   final bool isTamil;
 
+  static const String _privacyPolicyUrl =
+      'https://josesheeban.github.io/Anbin-Kaditham/privacy.html';
+
   const AboutUsScreen({super.key, required this.isTamil});
+
+  void _copyToClipboard(BuildContext context, String text, String message) {
+    Clipboard.setData(ClipboardData(text: text));
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(
+        content: Text(message, style: GoogleFonts.hindMadurai()),
+        duration: const Duration(seconds: 2),
+      ),
+    );
+  }
+
+  Future<void> _openPrivacyPolicy(BuildContext context) async {
+    final Uri uri = Uri.parse(_privacyPolicyUrl);
+    try {
+      final bool launched = await launchUrl(
+        uri,
+        mode: LaunchMode.externalApplication,
+      );
+      if (!launched && context.mounted) {
+        _copyToClipboard(
+          context,
+          _privacyPolicyUrl,
+          isTamil
+              ? 'தனியுரிமைக் கொள்கை இணைப்பு நகலெடுக்கப்பட்டது'
+              : 'Privacy Policy link copied to clipboard',
+        );
+      }
+    } catch (_) {
+      if (context.mounted) {
+        _copyToClipboard(
+          context,
+          _privacyPolicyUrl,
+          isTamil
+              ? 'தனியுரிமைக் கொள்கை இணைப்பு நகலெடுக்கப்பட்டது'
+              : 'Privacy Policy link copied to clipboard',
+        );
+      }
+    }
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -27,10 +71,12 @@ class AboutUsScreen extends StatelessWidget {
         ),
         title: Text(
           isTamil ? "எங்களை பற்றி" : "About Us",
-          style: GoogleFonts.hindMadurai(fontWeight: FontWeight.bold, color: Colors.white),
+          style: GoogleFonts.hindMadurai(
+            fontWeight: FontWeight.bold,
+            color: Colors.white,
+          ),
         ),
       ),
-      // Wrapped with SingleChildScrollView for scrollability
       body: SingleChildScrollView(
         child: Center(
           child: Padding(
@@ -48,7 +94,7 @@ class AboutUsScreen extends StatelessWidget {
                   child: Icon(Icons.church, size: 80, color: gold),
                 ),
                 const SizedBox(height: 20),
-                
+
                 // --- App Title ---
                 Text(
                   isTamil ? "அன்பின் கடிதம்" : "Anbin Kaditham",
@@ -59,19 +105,21 @@ class AboutUsScreen extends StatelessWidget {
                   ),
                 ),
                 const SizedBox(height: 5),
-                
+
                 // --- Version ---
                 Text(
                   "Version 1.0.0",
                   style: TextStyle(color: Colors.grey[600], fontSize: 16),
                 ),
                 const SizedBox(height: 30),
-                
+
                 // --- Description Card ---
                 Card(
                   color: cardColor,
                   elevation: 3,
-                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(15)),
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(15),
+                  ),
                   child: Padding(
                     padding: const EdgeInsets.all(20.0),
                     child: Text(
@@ -87,10 +135,128 @@ class AboutUsScreen extends StatelessWidget {
                     ),
                   ),
                 ),
-                
-                // Replaced Spacer with SizedBox for scroll view compatibility
-                const SizedBox(height: 40),
-                
+
+                const SizedBox(height: 20),
+
+                // --- Contact Us & Privacy Policy Card ---
+                Card(
+                  color: cardColor,
+                  elevation: 3,
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(15),
+                  ),
+                  child: Padding(
+                    padding: const EdgeInsets.all(20.0),
+                    child: Column(
+                      children: [
+                        Text(
+                          isTamil ? "தொடர்பு கொள்ள" : "Contact Us",
+                          style: GoogleFonts.hindMadurai(
+                            fontSize: 18,
+                            fontWeight: FontWeight.bold,
+                            color: mainColor,
+                          ),
+                        ),
+                        const SizedBox(height: 8),
+                        Text(
+                          isTamil
+                              ? "உங்கள் கருத்துகள், ஆலோசனைகள் மற்றும் சந்தேகங்களுக்கு எங்களைத் தொடர்பு கொள்ளவும்:"
+                              : "For feedback, suggestions, or support, reach out via email:",
+                          textAlign: TextAlign.center,
+                          style: GoogleFonts.hindMadurai(
+                            fontSize: 14,
+                            color: textColor.withValues(alpha: 0.8),
+                          ),
+                        ),
+                        const SizedBox(height: 14),
+                        InkWell(
+                          onTap: () => _copyToClipboard(
+                            context,
+                            'josesheeban@gmail.com',
+                            isTamil
+                                ? 'மின்னஞ்சல் முகவரி நகலெடுக்கப்பட்டது'
+                                : 'Email address copied to clipboard',
+                          ),
+                          borderRadius: BorderRadius.circular(10),
+                          child: Container(
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 14,
+                              vertical: 10,
+                            ),
+                            decoration: BoxDecoration(
+                              color: mainColor.withValues(alpha: 0.08),
+                              borderRadius: BorderRadius.circular(10),
+                              border: Border.all(
+                                color: mainColor.withValues(alpha: 0.3),
+                              ),
+                            ),
+                            child: Row(
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                Icon(Icons.email_outlined, size: 20, color: mainColor),
+                                const SizedBox(width: 8),
+                                Flexible(
+                                  child: Text(
+                                    'josesheeban@gmail.com',
+                                    style: TextStyle(
+                                      fontSize: 15,
+                                      fontWeight: FontWeight.w600,
+                                      color: mainColor,
+                                    ),
+                                  ),
+                                ),
+                                const SizedBox(width: 8),
+                                Icon(Icons.copy_rounded, size: 18, color: mainColor),
+                              ],
+                            ),
+                          ),
+                        ),
+                        const SizedBox(height: 16),
+                        Divider(color: Colors.grey.withValues(alpha: 0.25)),
+                        const SizedBox(height: 8),
+                        InkWell(
+                          onTap: () => _openPrivacyPolicy(context),
+                          borderRadius: BorderRadius.circular(10),
+                          child: Padding(
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 12,
+                              vertical: 8,
+                            ),
+                            child: Row(
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                Icon(
+                                  Icons.privacy_tip_outlined,
+                                  size: 20,
+                                  color: mainColor,
+                                ),
+                                const SizedBox(width: 8),
+                                Text(
+                                  isTamil ? "தனியுரிமைக் கொள்கை" : "Privacy Policy",
+                                  style: GoogleFonts.hindMadurai(
+                                    fontSize: 15,
+                                    fontWeight: FontWeight.w600,
+                                    color: mainColor,
+                                    decoration: TextDecoration.underline,
+                                  ),
+                                ),
+                                const SizedBox(width: 6),
+                                Icon(
+                                  Icons.open_in_new_rounded,
+                                  size: 16,
+                                  color: mainColor,
+                                ),
+                              ],
+                            ),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+
+                const SizedBox(height: 35),
+
                 // --- Developed By Section ---
                 Text(
                   isTamil ? "உருவாக்கம்:" : "Developed by",
@@ -101,7 +267,7 @@ class AboutUsScreen extends StatelessWidget {
                 ),
                 const SizedBox(height: 5),
                 Text(
-                  "ChristCoders",
+                  isTamil ? "ஷீபன் ஜோஸ்" : "Sheeban Jose",
                   style: GoogleFonts.hindMadurai(
                     fontSize: 20,
                     fontWeight: FontWeight.bold,
@@ -109,7 +275,7 @@ class AboutUsScreen extends StatelessWidget {
                     letterSpacing: 1.2,
                   ),
                 ),
-                
+
                 const SizedBox(height: 20),
 
                 // --- Footer ---
