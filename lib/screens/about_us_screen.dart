@@ -255,7 +255,84 @@ class AboutUsScreen extends StatelessWidget {
                   ),
                 ),
 
-                const SizedBox(height: 35),
+                const SizedBox(height: 20),
+
+                // --- Copyright & Attribution Card ---
+                Card(
+                  color: cardColor,
+                  elevation: 3,
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(15),
+                  ),
+                  child: Padding(
+                    padding: const EdgeInsets.all(20.0),
+                    child: Column(
+                      children: [
+                        Row(
+                          mainAxisAlignment: MainAxisAlignment.center,
+                          children: [
+                            Icon(Icons.copyright_rounded, size: 20, color: mainColor),
+                            const SizedBox(width: 6),
+                            Text(
+                              isTamil ? "பதிப்புரிமை" : "Copyright",
+                              style: GoogleFonts.hindMadurai(
+                                fontSize: 18,
+                                fontWeight: FontWeight.bold,
+                                color: mainColor,
+                              ),
+                            ),
+                          ],
+                        ),
+                        const SizedBox(height: 10),
+                        Text(
+                          isTamil
+                              ? "© 2026 ஷீபன் ஜோஸ். அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை."
+                              : "© 2026 Sheeban Jose. All rights reserved.",
+                          textAlign: TextAlign.center,
+                          style: GoogleFonts.hindMadurai(
+                            fontSize: 14,
+                            fontWeight: FontWeight.w600,
+                            color: textColor,
+                          ),
+                        ),
+                        const SizedBox(height: 10),
+                        Text(
+                          isTamil
+                              ? "அன்பின் கடிதம் ஒரு தனிப்பட்ட கத்தோலிக்க பக்திச் செயலியாகும். இது வத்திக்கான் அல்லது எந்தவொரு மறைமாவட்டத்தின் அதிகாரப்பூர்வ வெளியீடு அல்ல. திருவிவிலியப் பகுதிகள், வழிபாட்டு வாசகங்கள் மற்றும் பொதுச் செய்திகள் (Vatican News) அந்தந்த உரிமையாளர்களுக்கு உரியவை."
+                              : "Anbin Kaditham is an independent Catholic devotional app and is not an official publication of the Holy See or any diocese. Scripture texts, liturgical readings, and public news feeds (such as Vatican News) remain the property of their respective copyright holders.",
+                          textAlign: TextAlign.center,
+                          style: GoogleFonts.hindMadurai(
+                            fontSize: 13,
+                            height: 1.6,
+                            color: textColor.withValues(alpha: 0.75),
+                          ),
+                        ),
+                        const SizedBox(height: 12),
+                        Divider(color: Colors.grey.withValues(alpha: 0.25)),
+                        const SizedBox(height: 4),
+                        TextButton.icon(
+                          onPressed: () => showLicensePage(
+                            context: context,
+                            applicationName: isTamil ? 'அன்பின் கடிதம்' : 'Anbin Kaditham',
+                            applicationVersion: '1.0.0',
+                            applicationLegalese: '© 2026 Sheeban Jose. All rights reserved.',
+                          ),
+                          icon: Icon(Icons.description_outlined, size: 18, color: mainColor),
+                          label: Text(
+                            isTamil ? 'திறந்த மூல உரிமங்கள்' : 'Open Source Licenses',
+                            style: GoogleFonts.hindMadurai(
+                              fontSize: 14,
+                              fontWeight: FontWeight.w600,
+                              color: mainColor,
+                            ),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+
+                const SizedBox(height: 30),
 
                 // --- Developed By Section ---
                 Text(
